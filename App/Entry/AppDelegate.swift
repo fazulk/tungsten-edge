@@ -75,6 +75,15 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
         store: settingsStore,
         coordinator: settingsCoordinator,
         licenseStore: licenseStore,
+        collectDiagnostics: { [weak self] includesTitles, completion in
+            guard let self else { return }
+            DiagnosticSnapshotCollector.collect(
+                runtime: self.runtime, orchestrator: self.panelCoordinator, store: self.settingsStore,
+                kept: self.keptAppStore, drawer: self.drawerStore, messaging: self.messagingStore,
+                folders: self.pinnedFolderStore, appVersion: self.settingsCoordinator.versionTitle,
+                includeTitles: includesTitles, completion: completion
+            )
+        },
         // 直通 showWelcomeWindow()，不走 presentWelcomeGuideIfNeeded()——那条对
         // hasSeenWelcome 已置位的存量用户永远静默跳过，而存量用户正是这个入口的全部受众。
         // 入口 2026-09-01 从状态栏菜单搬进设置卡「通用」页（owner 拍板）；直通这一点不变。
@@ -134,6 +143,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
         // 行缓冲 stdout：从命令行/后台启动时，print() 输出到文件默认是块缓冲，
         // 日志要攒满缓冲区才落盘。改成行缓冲后每条 print 立即写出，便于实时读日志。
         setvbuf(stdout, nil, _IOLBF, 0)
+        _ = IssueLog.shared
 
         startMainLoopStallProbeIfTracing()
         StackPopupSnapshotProbe.runIfRequested()
@@ -297,6 +307,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
     }
 
     func applicationWillTerminate(_ notification: Notification) {
+        IssueLog.shared.flush()
         SystemResizeCursor.shared.reset()   // never leave the ▲▼ or a hidden pointer behind us
         SystemCursorHider.shared.show()
         trashSettingSubscription = nil
@@ -585,11 +596,14 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
         runtime.onToggleDrawer = { [weak coordinator] in coordinator?.toggleDrawer() }
         // Menu height slider ↔ every bar's grip-drag transaction. Weak: the orchestrator is
         // dropped on permission loss.
-        settingsCoordinator.taskbarHeightSessionHandler = { [weak coordinator] editing in
-            coordinator?.setSettingsHeightSessionActive(editing)
+        settingsCoordinator.layoutSessionBeginHandler = { [weak coordinator] kind in
+            coordinator?.beginLayoutSession(kind) ?? 0
         }
-        settingsCoordinator.taskbarHeightUpdateHandler = { [weak coordinator] in
-            coordinator?.commitSettingsPanelHeight()
+        settingsCoordinator.layoutSessionEndHandler = { [weak coordinator] token in
+            coordinator?.endLayoutSession(token: token)
+        }
+        settingsCoordinator.layoutSessionAcceptsHandler = { [weak coordinator] token, kind in
+            coordinator?.layoutSession.accepts(token, kind: kind) == true
         }
         coordinator.onAddFolder = { [weak self] in self?.presentAddPinnedFolderPanel() }
         // 右键任务条 / 胶囊弹钨极菜单。走到这里说明已授权且不是临时副本，

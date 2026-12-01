@@ -1,6 +1,107 @@
 {
   "sourceLanguage": "en",
   "strings": {
+    "A maximized window couldn't be kept clear of the taskbar, so adjusting it was paused": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A maximized window couldn't be kept clear of the taskbar, so adjusting it was paused"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "最大化窗口没能避开任务条，已暂停调整它"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "最大化的視窗無法避開工作列，已暫停調整"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "最大化したウインドウをタスクバーから避けられなかったため、調整を一時停止しました"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ein maximiertes Fenster konnte nicht von der Taskleiste freigehalten werden, daher wurde die Anpassung pausiert"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Une fenêtre agrandie n’a pas pu être maintenue hors de la barre des tâches ; son ajustement a été suspendu"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No se pudo mantener una ventana maximizada fuera de la barra de tareas, así que se pausó su ajuste"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No se pudo mantener una ventana maximizada fuera de la barra de tareas, así que se pausó su ajuste"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Não foi possível manter uma janela maximizada longe da barra de tarefas, então o ajuste foi pausado"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Não foi possível manter uma janela maximizada afastada da barra de tarefas, pelo que o ajuste foi pausado"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Non è stato possibile tenere una finestra ingrandita lontana dalla barra delle applicazioni, quindi la regolazione è stata sospesa"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "최대화된 윈도우가 작업 표시줄을 피하도록 유지하지 못해 조정을 일시 중지했습니다"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Не удалось удержать развёрнутое окно над панелью задач, поэтому его подстройка приостановлена"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Büyütülmüş bir pencere görev çubuğundan uzak tutulamadı, bu yüzden ayarlanması duraklatıldı"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "एक बड़ी की गई विंडो को टास्कबार से दूर नहीं रखा जा सका, इसलिए उसे समायोजित करना रोक दिया गया"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Không thể giữ cửa sổ phóng to tránh khỏi thanh tác vụ nên đã tạm dừng điều chỉnh"
+          }
+        }
+      }
+    },
     "Cancel": {
       "extractionState": "manual",
       "localizations": {
@@ -98,6 +199,511 @@
           "stringUnit": {
             "state": "translated",
             "value": "Hủy"
+          }
+        }
+      }
+    },
+    "Copied": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copied"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已复制"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已拷貝"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "コピーしました"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kopiert"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copié"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copiado"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copiado"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copiado"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copiado"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copiato"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "복사됨"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Скопировано"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kopyalandı"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "कॉपी हो गया"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đã sao chép"
+          }
+        }
+      }
+    },
+    "Collect Again": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Collect Again"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "重新收集"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "重新收集"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "再収集"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Erneut erfassen"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Collecter à nouveau"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Recopilar de nuevo"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Recopilar de nuevo"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Coletar novamente"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Recolher novamente"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Raccogli di nuovo"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "다시 수집"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Собрать заново"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Yeniden Topla"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "फिर से एकत्र करें"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Thu thập lại"
+          }
+        }
+      }
+    },
+    "Collecting diagnostics…": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Collecting diagnostics…"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在收集诊断信息…"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在收集診斷資訊⋯"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "診断情報を収集中…"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Diagnoseinformationen werden erfasst…"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Collecte des informations de diagnostic…"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Recopilando información de diagnóstico…"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Recopilando información de diagnóstico…"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Coletando informações de diagnóstico…"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A recolher informações de diagnóstico…"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Raccolta delle informazioni diagnostiche…"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "진단 정보 수집 중…"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Сбор диагностических данных…"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tanılama bilgileri toplanıyor…"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "डायग्नोस्टिक जानकारी इकट्ठी की जा रही है…"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đang thu thập thông tin chẩn đoán…"
+          }
+        }
+      }
+    },
+    "Collecting…": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Collecting…"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在收集…"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在收集…"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "収集中…"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wird erfasst …"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Collecte en cours…"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Recopilando…"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Recopilando…"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Coletando…"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A recolher…"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Raccolta in corso…"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "수집 중…"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Сбор…"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Toplanıyor…"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "एकत्र किया जा रहा है…"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đang thu thập…"
+          }
+        }
+      }
+    },
+    "Collected at %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Collected at %@"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "收集于 %@"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "收集於 %@"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ に収集"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Erfasst um %@"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Collecté à %@"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Recopilado a las %@"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Recopilado a las %@"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Coletado às %@"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Recolhido às %@"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Raccolto alle %@"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@에 수집됨"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Собрано в %@"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ itibarıyla toplandı"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ पर एकत्र किया गया"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Thu thập lúc %@"
           }
         }
       }
@@ -203,6 +809,107 @@
         }
       }
     },
+    "Only problems Tungsten Edge can notice by itself are listed here.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Only problems Tungsten Edge can notice by itself are listed here."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "这里只列钨极自己能察觉的那部分问题。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "這裡只會列出Tungsten Edge自己能察覺的問題。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ここには、Tungsten Edgeが自分で検知できる問題だけが表示されます。"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hier erscheinen nur Probleme, die Tungsten Edge selbst bemerken kann."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Seuls les problèmes que Tungsten Edge peut remarquer de lui-même apparaissent ici."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aquí solo aparecen los problemas que Tungsten Edge puede detectar por sí mismo."
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aquí solo aparecen los problemas que Tungsten Edge puede detectar por sí mismo."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aqui aparecem apenas os problemas que o Tungsten Edge consegue notar sozinho."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aqui aparecem apenas os problemas que o Tungsten Edge consegue detetar sozinho."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Qui compaiono solo i problemi che Tungsten Edge riesce a notare da solo."
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "여기에는 Tungsten Edge가 스스로 감지할 수 있는 문제만 표시됩니다."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Здесь показываются только проблемы, которые Tungsten Edge может заметить сам."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Burada yalnızca Tungsten Edge'in kendi başına fark edebildiği sorunlar listelenir."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "यहाँ केवल वे समस्याएँ दिखती हैं जिन्हें Tungsten Edge खुद पहचान सकता है।"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ở đây chỉ liệt kê những sự cố mà Tungsten Edge tự phát hiện được."
+          }
+        }
+      }
+    },
     "Single-display mode": {
       "comment": "单/多屏模式子菜单 · 第一组标题（跟随栏 / 固定在某屏）",
       "localizations": {
@@ -257,7 +964,7 @@
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "Modo de tela única"
+            "value": "Tela única"
           }
         },
         "pt-PT": {
@@ -358,7 +1065,7 @@
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "Modo de várias telas"
+            "value": "Múltiplas telas"
           }
         },
         "pt-PT": {
@@ -862,7 +1569,7 @@
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "%@ (sem conexão)"
+            "value": "%@ (desconectado)"
           }
         },
         "pt-PT": {
@@ -1063,7 +1770,7 @@
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "%@ falhou (código de estado %d)."
+            "value": "%@ falhou (código de status %d)."
           }
         },
         "pt-PT": {
@@ -1207,6 +1914,208 @@
           "stringUnit": {
             "state": "translated",
             "value": "%@ đã được ứng dụng khác sử dụng. Phím tắt trước đó vẫn đang hoạt động."
+          }
+        }
+      }
+    },
+    "%d more — Copy Report includes all of them.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%d more — Copy Report includes all of them."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "还有 %d 条，复制报告里有全部。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "還有%d筆，「拷貝報告」會包含全部記錄。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ほか%d件。「レポートをコピー」ですべて含まれます。"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%d weitere – „Bericht kopieren“ enthält alle."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%d de plus — « Copier le rapport » les inclut tous."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%d más. «Copiar informe» los incluye todos."
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%d más. «Copiar informe» los incluye todos."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mais %d — “Copiar relatório” inclui todos."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mais %d — “Copiar relatório” inclui todos."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Altri %d. “Copia rapporto” li include tutti."
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%d개 더 있음. ‘보고서 복사’에 모두 포함됩니다."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ещё %d. «Скопировать отчёт» включает все записи."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%d tane daha. “Raporu Kopyala” hepsini içerir."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%d और — “रिपोर्ट कॉपी करें” में सभी शामिल हैं।"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Còn %d mục nữa — “Sao chép báo cáo” bao gồm tất cả."
+          }
+        }
+      }
+    },
+    "%d times": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%d times"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%d 次"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%d次"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%d回"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%d Mal"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%d fois"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%d veces"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%d veces"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%d vezes"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%d vezes"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%d volte"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%d회"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%d раз"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%d kez"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%d बार"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%d lần"
           }
         }
       }
@@ -2570,7 +3479,7 @@
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "Não é possível ler um dos anexos"
+            "value": "Não foi possível ler um anexo"
           }
         },
         "pt-PT": {
@@ -3322,6 +4231,107 @@
         }
       }
     },
+    "Attach Diagnostics": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Attach Diagnostics"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "附上诊断信息"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "附上診斷資訊"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "診断情報を添付"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Diagnoseinformationen anhängen"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Joindre les informations de diagnostic"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Adjuntar información de diagnóstico"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Adjuntar información de diagnóstico"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Anexar informações de diagnóstico"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Anexar informações de diagnóstico"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Allega informazioni diagnostiche"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "진단 정보 첨부"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Приложить диагностические данные"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tanılama bilgilerini ekle"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "डायग्नोस्टिक जानकारी संलग्न करें"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đính kèm thông tin chẩn đoán"
+          }
+        }
+      }
+    },
     "Attach a screenshot (PNG, JPEG, GIF, HEIC) or a screen recording (MOV, MP4).": {
       "comment": "反馈附件被拒 · 类型不在白名单",
       "localizations": {
@@ -3477,7 +4487,7 @@
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "Limite de anexos de hoje atingido"
+            "value": "Limite diário de anexos atingido"
           }
         },
         "pt-PT": {
@@ -3578,7 +4588,7 @@
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "Anexos grandes demais"
+            "value": "Os anexos são grandes demais"
           }
         },
         "pt-PT": {
@@ -3879,7 +4889,7 @@
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "Relatório de Bug"
+            "value": "Relato de Bug"
           }
         },
         "pt-PT": {
@@ -3979,7 +4989,7 @@
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "Não é possível abrir os ajustes do Dock"
+            "value": "Não foi possível abrir os ajustes do Dock"
           }
         },
         "pt-PT": {
@@ -4080,7 +5090,7 @@
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "Não é possível ler esse arquivo"
+            "value": "Não foi possível ler esse arquivo"
           }
         },
         "pt-PT": {
@@ -5084,7 +6094,7 @@
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "Verifique sua caixa de entrada e clique no link de confirmação para concluir a inscrição. Se ele não estiver lá, verifique a pasta de spam ou a aba Promoções do Gmail."
+            "value": "Verifique sua caixa de entrada e clique no link de confirmação para concluir a inscrição. Se não encontrar a mensagem, verifique a pasta de spam ou a guia Promoções do Gmail."
           }
         },
         "pt-PT": {
@@ -5185,7 +6195,7 @@
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "Verifique sua conexão de rede e tente novamente, ou envie um e-mail para support@tungstenedge.app."
+            "value": "Verifique sua conexão e tente novamente ou escreva para support@tungstenedge.app."
           }
         },
         "pt-PT": {
@@ -5285,7 +6295,7 @@
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "Verifique sua conexão de rede e tente novamente, ou deixe seu endereço em tungstenedge.app."
+            "value": "Verifique sua conexão e tente novamente ou informe seu endereço em tungstenedge.app."
           }
         },
         "pt-PT": {
@@ -5887,7 +6897,7 @@
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "Contato longo demais"
+            "value": "O contato é longo demais"
           }
         },
         "pt-PT": {
@@ -6230,6 +7240,107 @@
           "stringUnit": {
             "state": "translated",
             "value": "Sao chép đường dẫn"
+          }
+        }
+      }
+    },
+    "Copy Report": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copy Report"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "复制报告"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "拷貝報告"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "レポートをコピー"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bericht kopieren"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copier le rapport"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copiar informe"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copiar informe"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copiar relatório"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copiar relatório"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copia rapporto"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "보고서 복사"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Скопировать отчёт"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Raporu Kopyala"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "रिपोर्ट कॉपी करें"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sao chép báo cáo"
           }
         }
       }
@@ -6635,6 +7746,107 @@
         }
       }
     },
+    "Couldn’t collect diagnostics. Try collecting again.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Couldn’t collect diagnostics. Try collecting again."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "未能收集诊断信息，请重新收集。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "無法收集診斷資訊，請重新收集。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "診断情報を収集できませんでした。もう一度収集してください。"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Diagnoseinformationen konnten nicht erfasst werden. Versuche es erneut."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Impossible de collecter les informations de diagnostic. Réessayez."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No se pudo recopilar la información de diagnóstico. Inténtalo de nuevo."
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No se pudo recopilar la información de diagnóstico. Inténtalo de nuevo."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Não foi possível coletar as informações de diagnóstico. Tente novamente."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Não foi possível recolher as informações de diagnóstico. Tente novamente."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Impossibile raccogliere le informazioni diagnostiche. Riprova."
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "진단 정보를 수집할 수 없습니다. 다시 수집해 주세요."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Не удалось собрать диагностические данные. Попробуйте ещё раз."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tanılama bilgileri toplanamadı. Yeniden deneyin."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "डायग्नोस्टिक जानकारी इकट्ठी नहीं हो सकी। फिर से कोशिश करें।"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Không thể thu thập thông tin chẩn đoán. Hãy thử lại."
+          }
+        }
+      }
+    },
     "Couldn’t start a new instance of Tungsten Edge: %@\n\nYou can click Retry, or quit and open it manually from your Applications folder.": {
       "comment": "%@ 是系统返回的错误描述",
       "localizations": {
@@ -6689,7 +7901,7 @@
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "Não foi possível iniciar uma nova instância do Tungsten Edge: %@\n\nVocê pode clicar em Tentar Novamente, ou encerrar e abri-lo manualmente a partir da pasta Aplicativos."
+            "value": "Não foi possível iniciar uma nova instância do Tungsten Edge: %@\n\nVocê pode selecionar Tentar novamente ou encerrar o aplicativo e abri-lo manualmente pela pasta Aplicativos."
           }
         },
         "pt-PT": {
@@ -6832,6 +8044,107 @@
           "stringUnit": {
             "state": "translated",
             "value": "Không thể cập nhật danh sách Mục đăng nhập."
+          }
+        }
+      }
+    },
+    "Customization": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Customization"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "深度自定"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "深度自訂"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "カスタマイズ"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Anpassung"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Personnalisation"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Personalización"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Personalización"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Personalização"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Personalização"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Personalizzazione"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "사용자화"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Настройка"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Özelleştirme"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "अनुकूलन"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tùy chỉnh"
           }
         }
       }
@@ -7439,202 +8752,204 @@
         }
       }
     },
-    "Diagnostic Info": {
+    "Diagnostic Report": {
+      "extractionState": "manual",
       "localizations": {
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "诊断信息"
-          }
-        },
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Diagnostic Info"
+            "value": "Diagnostic Report"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "诊断报告"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "診斷資訊"
+            "value": "診斷報告"
           }
         },
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "診断情報"
+            "value": "診断レポート"
           }
         },
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Diagnoseinformationen"
+            "value": "Diagnosebericht"
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Informations de diagnostic"
+            "value": "Rapport de diagnostic"
           }
         },
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "Información de diagnóstico"
+            "value": "Informe de diagnóstico"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Información de diagnóstico"
+            "value": "Informe de diagnóstico"
           }
         },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "Informações de diagnóstico"
+            "value": "Relatório de diagnóstico"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Informações de diagnóstico"
+            "value": "Relatório de diagnóstico"
           }
         },
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "Informazioni di diagnostica"
+            "value": "Rapporto diagnostico"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "진단 정보"
+            "value": "진단 보고서"
           }
         },
         "ru": {
           "stringUnit": {
             "state": "translated",
-            "value": "Диагностическая информация"
+            "value": "Диагностический отчёт"
           }
         },
         "tr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tanılama Bilgileri"
+            "value": "Tanılama Raporu"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "डायग्नोस्टिक जानकारी"
+            "value": "निदान रिपोर्ट"
           }
         },
         "vi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Thông tin chẩn đoán"
+            "value": "Báo cáo chẩn đoán"
           }
         }
       }
     },
-    "Diagnostic Info Copied": {
+    "Diagnostics": {
+      "extractionState": "manual",
       "localizations": {
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "诊断信息已拷贝"
-          }
-        },
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Diagnostic Info Copied"
+            "value": "Diagnostics"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "诊断"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "已拷貝診斷資訊"
+            "value": "診斷"
           }
         },
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "診断情報をコピーしました"
+            "value": "診断"
           }
         },
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Diagnoseinformationen kopiert"
+            "value": "Diagnose"
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Informations de diagnostic copiées"
+            "value": "Diagnostic"
           }
         },
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "Información de diagnóstico copiada"
+            "value": "Diagnóstico"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Información de diagnóstico copiada"
+            "value": "Diagnóstico"
           }
         },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "Informações de diagnóstico copiadas"
+            "value": "Diagnóstico"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Informações de diagnóstico copiadas"
+            "value": "Diagnóstico"
           }
         },
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "Informazioni di diagnostica copiate"
+            "value": "Diagnostica"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "진단 정보를 복사했습니다"
+            "value": "진단"
           }
         },
         "ru": {
           "stringUnit": {
             "state": "translated",
-            "value": "Диагностическая информация скопирована"
+            "value": "Диагностика"
           }
         },
         "tr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tanılama bilgileri kopyalandı"
+            "value": "Tanılama"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "डायग्नोस्टिक जानकारी कॉपी की गई"
+            "value": "निदान"
           }
         },
         "vi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Đã sao chép thông tin chẩn đoán"
+            "value": "Chẩn đoán"
           }
         }
       }
@@ -7892,7 +9207,7 @@
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "Os ajustes do Dock não podem ser alterados diretamente a partir de um ambiente com sandbox."
+            "value": "Não é possível alterar os ajustes do Dock diretamente em um ambiente isolado (sandbox)."
           }
         },
         "pt-PT": {
@@ -9751,6 +11066,107 @@
         }
       }
     },
+    "Fixed window label width": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fixed window label width"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "固定窗口标签宽度"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "固定視窗標籤寬度"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ウインドウラベルの幅を固定"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Feste Breite für Fenstertitel"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Largeur fixe des titres de fenêtres"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ancho fijo de las etiquetas de ventana"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ancho fijo de las etiquetas de ventana"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Largura fixa dos rótulos de janela"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Largura fixa das etiquetas de janela"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Larghezza fissa delle etichette delle finestre"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "윈도우 레이블 너비 고정"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Фиксированная ширина названий окон"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sabit pencere etiketi genişliği"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "विंडो लेबल की चौड़ाई तय रखें"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cố định độ rộng nhãn cửa sổ"
+          }
+        }
+      }
+    },
     "Flips mouse-wheel scrolling system-wide, like Scroll Reverser. Trackpads and Magic Mouse are not affected. Tungsten Edge only inverts the direction values of scroll-wheel events; nothing is recorded or sent anywhere. If Scroll Reverser or Mos is also running, the two cancel out — keep only one.": {
       "comment": "设置窗口 · 反转滚轮说明（改写输入事件的披露文案）",
       "localizations": {
@@ -10207,7 +11623,7 @@
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "Passe o cursor sobre a borda inferior de uma tela para mudar"
+            "value": "Passe o cursor sobre a borda inferior de uma tela para alternar"
           }
         },
         "pt-PT": {
@@ -11109,7 +12525,7 @@
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "Se o interruptor já estiver ativado e nada acontecer, um registro de permissão deixado por uma versão anterior pode não corresponder mais a esta cópia do Tungsten Edge. Você pode redefini-lo:\n\n1. Primeiro, encerre o Tungsten Edge — enquanto ele estiver em execução, o botão de menos na lista fica acinzentado e a entrada não pode ser removida.\n2. Em Privacidade e Segurança > Acessibilidade, selecione Tungsten Edge na lista e remova-o com o botão de menos. Pode haver mais de uma entrada; remova todas.\n3. Abra o Tungsten Edge novamente a partir da pasta Aplicativos, depois adicione-o e ative o interruptor quando solicitado."
+            "value": "Se o interruptor já estiver ativado e nada acontecer, um registro de permissão de uma versão anterior pode não corresponder a esta cópia do Tungsten Edge. Você pode redefini-lo:\n\n1. Encerre o Tungsten Edge. Enquanto ele estiver em execução, o botão de menos na lista ficará desativado e não será possível remover a entrada.\n2. Em Privacidade e Segurança > Acessibilidade, selecione Tungsten Edge na lista e remova-o pelo botão de menos. Pode haver mais de uma entrada; remova todas.\n3. Abra o Tungsten Edge pela pasta Aplicativos. Adicione-o novamente e ative o interruptor quando solicitado."
           }
         },
         "pt-PT": {
@@ -11152,6 +12568,106 @@
           "stringUnit": {
             "state": "translated",
             "value": "Nếu công tắc đã bật mà không có gì xảy ra, bản ghi quyền do phiên bản cũ để lại có thể không còn khớp với bản Tungsten Edge này. Bạn có thể đặt lại như sau:\n\n1. Trước tiên hãy thoát Tungsten Edge — khi ứng dụng đang chạy, nút dấu trừ trong danh sách bị mờ và không thể xóa mục.\n2. Trong Quyền riêng tư & Bảo mật > Trợ năng, chọn Tungsten Edge trong danh sách rồi xóa bằng nút dấu trừ. Có thể có nhiều hơn một mục; hãy xóa tất cả.\n3. Mở lại Tungsten Edge từ thư mục Ứng dụng, sau đó thêm ứng dụng và bật công tắc khi được nhắc."
+          }
+        }
+      }
+    },
+    "If the switch is already on and nothing happens, a permission record left by an older version may no longer match this copy of Tungsten Edge. You can reset it:\n\n1. Quit Tungsten Edge first — while it is running, the minus button in the list is greyed out and the entry cannot be removed.\n2. In Privacy & Security > Device Control and Data Access, select Tungsten Edge in the list and remove it with the minus button. There may be more than one entry; remove them all.\n3. Open Tungsten Edge again from your Applications folder, then add it and turn the switch on when prompted.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "如果你已经打开了开关却还是没生效，可能是旧版本留下的授权记录不再匹配当前这份钨极。可以这样重置一次：\n\n1. 先退出钨极——应用还在运行时，列表里的减号是灰的，删不掉。\n2. 在“隐私与安全性 → 设备控制和数据访问”里把列表中的 Tungsten Edge 用减号删掉，可能不止一条，都删掉。\n3. 从“应用程序”重新打开钨极，按提示重新添加并打开开关。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "If the switch is already on and nothing happens, a permission record left by an older version may no longer match this copy of Tungsten Edge. You can reset it:\n\n1. Quit Tungsten Edge first — while it is running, the minus button in the list is greyed out and the entry cannot be removed.\n2. In Privacy & Security > Device Control and Data Access, select Tungsten Edge in the list and remove it with the minus button. There may be more than one entry; remove them all.\n3. Open Tungsten Edge again from your Applications folder, then add it and turn the switch on when prompted."
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "如果你已經打開開關卻還是沒有反應，可能是舊版本留下的權限記錄已經不符合目前這份Tungsten Edge。你可以重設一次：\n\n1. 先結束Tungsten Edge——App還在執行時，列表裡的減號是灰的，項目刪不掉。\n2. 在「隱私權與安全性」>「裝置控制和資料取用」裡選取列表中的Tungsten Edge，用減號移除；可能不只一項，全部移除。\n3. 從「應用程式」檔案夾重新打開Tungsten Edge，再依照提示重新加入並打開開關。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "スイッチがすでにオンなのに何も起きない場合は、古いバージョンが残した許可の記録が現在のTungsten Edgeと一致していない可能性があります。次の手順でリセットできます。\n\n1. 先にTungsten Edgeを終了してください。実行中はリストの削除（-）ボタンが淡色表示になり、項目を削除できません。\n2. 「プライバシーとセキュリティ」>「デバイスの制御とデータへのアクセス」でリストからTungsten Edgeを選び、削除（-）ボタンで削除します。項目が複数ある場合は、すべて削除してください。\n3. 「アプリケーション」フォルダからTungsten Edgeを開き直し、表示される案内に従って追加し、スイッチをオンにします。"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wenn der Schalter bereits aktiviert ist und trotzdem nichts passiert, passt womöglich ein Berechtigungseintrag aus einer älteren Version nicht mehr zu dieser Kopie von Tungsten Edge. So setzt du ihn zurück:\n\n1. Beende zuerst Tungsten Edge – solange es läuft, ist die Minustaste in der Liste grau und der Eintrag lässt sich nicht entfernen.\n2. Wähle unter „Datenschutz & Sicherheit“ > „Gerätesteuerung und Datenzugriff“ Tungsten Edge in der Liste aus und entferne es mit der Minustaste. Es können mehrere Einträge vorhanden sein; entferne sie alle.\n3. Öffne Tungsten Edge erneut aus dem Ordner „Programme“, füge es dann hinzu und aktiviere den Schalter, wenn du dazu aufgefordert wirst."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Si l’interrupteur est déjà activé et que rien ne se passe, il se peut qu’une autorisation laissée par une version antérieure ne corresponde plus à cette copie de Tungsten Edge. Vous pouvez la réinitialiser :\n\n1. Quittez d’abord Tungsten Edge — tant qu’il est en cours d’exécution, le bouton moins de la liste est grisé et l’entrée ne peut pas être supprimée.\n2. Dans Confidentialité et sécurité > Contrôle de l’appareil et accès aux données, sélectionnez Tungsten Edge dans la liste et supprimez-le à l’aide du bouton moins. Il peut y avoir plusieurs entrées ; supprimez-les toutes.\n3. Rouvrez Tungsten Edge depuis votre dossier Applications, puis ajoutez-le et activez l’interrupteur lorsque vous y êtes invité."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Si el interruptor ya está activado y no pasa nada, puede que un registro de permiso que dejó una versión anterior ya no coincida con esta copia de Tungsten Edge. Puedes restablecerlo:\n\n1. Sal primero de Tungsten Edge: mientras se está ejecutando, el botón menos de la lista aparece atenuado y no se puede eliminar la entrada.\n2. En Privacidad y seguridad > Control de dispositivos y acceso a datos, selecciona Tungsten Edge en la lista y elimínalo con el botón menos. Puede haber más de una entrada; elimínalas todas.\n3. Vuelve a abrir Tungsten Edge desde la carpeta Aplicaciones, añádelo y activa el interruptor cuando se te pida."
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Si el interruptor ya está activado y no pasa nada, puede que un registro de permiso que dejó una versión anterior ya no coincida con esta copia de Tungsten Edge. Puedes restablecerlo:\n\n1. Primero sal de Tungsten Edge: mientras se está ejecutando, el botón menos de la lista aparece atenuado y no se puede eliminar la entrada.\n2. En Privacidad y seguridad > Control de dispositivos y acceso a los datos, selecciona Tungsten Edge en la lista y elimínalo con el botón menos. Puede haber más de una entrada; elimínalas todas.\n3. Vuelve a abrir Tungsten Edge desde la carpeta Aplicaciones, agrégalo y activa el interruptor cuando se te solicite."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Se o interruptor já estiver ativado e nada acontecer, um registro de permissão deixado por uma versão anterior pode não corresponder mais a esta cópia do Tungsten Edge. Você pode redefini-lo:\n\n1. Primeiro, encerre o Tungsten Edge — enquanto ele estiver em execução, o botão de menos na lista fica acinzentado e a entrada não pode ser removida.\n2. Em Privacidade e Segurança > Controle do Dispositivo e Acesso a Dados, selecione Tungsten Edge na lista e remova-o com o botão de menos. Pode haver mais de uma entrada; remova todas.\n3. Abra o Tungsten Edge novamente a partir da pasta Aplicativos, depois adicione-o e ative o interruptor quando solicitado."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Se o interruptor já estiver ativado e nada acontecer, é possível que um registo de permissão deixado por uma versão anterior já não corresponda a esta cópia do Tungsten Edge. Pode repô-lo:\n\n1. Comece por sair do Tungsten Edge – enquanto estiver em execução, o botão de menos na lista fica acinzentado e não é possível remover a entrada.\n2. Em Privacidade e segurança > Controlo do dispositivo e acesso a dados, selecione Tungsten Edge na lista e remova-o com o botão de menos. Pode existir mais de uma entrada; remova todas.\n3. Volte a abrir o Tungsten Edge a partir da pasta Aplicações, adicione-o e ative o interruptor quando lhe for pedido."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Se l’interruttore è già attivo e non succede nulla, è possibile che un’autorizzazione rimasta da una versione precedente non corrisponda più a questa copia di Tungsten Edge. Puoi reimpostarla:\n\n1. Esci prima da Tungsten Edge: finché è in esecuzione, il pulsante con il segno meno (–) nell’elenco è disattivato (in grigio) e non è possibile rimuovere la voce.\n2. In Privacy e sicurezza > Controllo del dispositivo e accesso ai dati, seleziona Tungsten Edge nell’elenco e rimuovilo con il pulsante con il segno meno (–). Potrebbero esserci più voci: rimuovile tutte.\n3. Riapri Tungsten Edge dalla cartella Applicazioni, poi aggiungilo e attiva l’interruttore quando richiesto."
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "스위치가 이미 켜져 있는데도 아무 반응이 없다면, 이전 버전이 남긴 권한 기록이 이 Tungsten Edge 사본과 더 이상 일치하지 않을 수 있습니다. 다음과 같이 재설정할 수 있습니다.\n\n1. 먼저 Tungsten Edge를 종료하십시오. 실행 중에는 목록의 빼기(−) 버튼이 비활성화되어 항목을 제거할 수 없습니다.\n2. 개인정보 보호 및 보안 > 기기 제어 및 데이터 접근에서 목록의 Tungsten Edge를 선택하고 빼기(−) 버튼으로 제거하십시오. 항목이 여러 개일 수 있으니 모두 제거하십시오.\n3. 응용 프로그램 폴더에서 Tungsten Edge를 다시 열고, 안내가 나타나면 추가한 다음 스위치를 켜십시오."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Если переключатель уже включен, но ничего не происходит, возможно, запись о разрешении, оставшаяся от старой версии, больше не соответствует этой копии Tungsten Edge. Ее можно сбросить:\n\n1. Сначала завершите Tungsten Edge: пока приложение запущено, кнопка «минус» в списке неактивна, и запись удалить нельзя.\n2. В разделе «Конфиденциальность и безопасность» > «Управление устройством и доступ к данным» выберите Tungsten Edge в списке и удалите запись кнопкой «минус». Записей может быть несколько — удалите все.\n3. Снова откройте Tungsten Edge из папки «Приложения», затем, когда появится запрос, добавьте приложение и включите переключатель."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Anahtar zaten açıksa ve hiçbir şey olmuyorsa, eski bir sürümden kalan izin kaydı Tungsten Edge’in bu kopyasıyla artık eşleşmiyor olabilir. Kaydı sıfırlayabilirsiniz:\n\n1. Önce Tungsten Edge’den çıkın — uygulama çalışırken listedeki eksi düğmesi soluk görünür ve kayıt çıkarılamaz.\n2. Gizlilik ve Güvenlik > Aygıt Denetimi ve Veri Erişimi bölümünde listeden Tungsten Edge’i seçin ve eksi düğmesiyle çıkarın. Birden fazla kayıt olabilir; hepsini çıkarın.\n3. Tungsten Edge’i Uygulamalar klasöründen yeniden açın, ardından istendiğinde onu ekleyin ve anahtarı açın."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "अगर स्विच पहले से चालू है और कुछ नहीं हो रहा, तो हो सकता है कि किसी पुराने संस्करण से बचा अनुमति रिकॉर्ड Tungsten Edge की इस कॉपी से अब मेल न खा रहा हो। आप इसे रीसेट कर सकते हैं:\n\n1. पहले Tungsten Edge बंद करें — जब तक यह चल रहा है, सूची में माइनस बटन ग्रे रहता है और एंट्री हटाई नहीं जा सकती।\n2. गोपनीयता और सुरक्षा > डिवाइस नियंत्रण और डेटा ऐक्सेस में सूची से Tungsten Edge चुनें और माइनस बटन से उसे हटाएँ। एक से ज़्यादा एंट्री हो सकती हैं; सभी हटा दें।\n3. Tungsten Edge को ऐप्लिकेशन फ़ोल्डर से दोबारा खोलें, फिर संकेत मिलने पर इसे जोड़ें और स्विच चालू करें।"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nếu công tắc đã bật mà không có gì xảy ra, bản ghi quyền do phiên bản cũ để lại có thể không còn khớp với bản Tungsten Edge này. Bạn có thể đặt lại như sau:\n\n1. Trước tiên hãy thoát Tungsten Edge — khi ứng dụng đang chạy, nút dấu trừ trong danh sách bị mờ và không thể xóa mục.\n2. Trong Quyền riêng tư & Bảo mật > Điều khiển thiết bị và truy cập dữ liệu, chọn Tungsten Edge trong danh sách rồi xóa bằng nút dấu trừ. Có thể có nhiều hơn một mục; hãy xóa tất cả.\n3. Mở lại Tungsten Edge từ thư mục Ứng dụng, sau đó thêm ứng dụng và bật công tắc khi được nhắc."
           }
         }
       }
@@ -11210,7 +12726,7 @@
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "Imagem grande demais"
+            "value": "A imagem é grande demais"
           }
         },
         "pt-PT": {
@@ -11253,6 +12769,107 @@
           "stringUnit": {
             "state": "translated",
             "value": "Ảnh quá lớn"
+          }
+        }
+      }
+    },
+    "Include Window Titles": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Include Window Titles"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "包括窗口标题"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "包含視窗標題"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ウインドウのタイトルを含める"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fenstertitel einschließen"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Inclure les titres des fenêtres"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Incluir títulos de ventanas"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Incluir títulos de ventanas"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Incluir títulos das janelas"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Incluir títulos das janelas"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Includi titoli delle finestre"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "윈도우 제목 포함"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Включить заголовки окон"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pencere Başlıklarını Dahil Et"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "विंडो शीर्षक शामिल करें"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bao gồm tiêu đề cửa sổ"
           }
         }
       }
@@ -11613,7 +13230,7 @@
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ele pode ter sido movido ou apagado. Remova-o e adicione-o novamente."
+            "value": "O arquivo pode ter sido movido ou apagado. Remova-o e anexe-o novamente."
           }
         },
         "pt-PT": {
@@ -12062,6 +13679,207 @@
         }
       }
     },
+    "Keyboard Shortcuts": {
+      "comment": "设置窗口 · 显隐快捷键",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "快捷键"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keyboard Shortcuts"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "快速鍵"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "キーボードショートカット"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tastaturkurzbefehle"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Raccourcis clavier"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Atajos de teclado"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Atajos de teclado"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Atalhos de Teclado"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Atalhos de teclado"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abbreviazioni da tastiera"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "키보드 단축키"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Сочетания клавиш"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Klavye Kestirmeleri"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "कीबोर्ड शॉर्टकट"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Phím tắt bàn phím"
+          }
+        }
+      }
+    },
+    "Avoid Taskbar": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "最大化避让"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Avoid Taskbar"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "最大化避開"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "タスクバーを避ける"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Taskleiste freihalten"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Éviter la barre"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Evitar la barra"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Evitar la barra"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Evitar a barra"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Evitar a barra"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Evita la barra"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "작업 표시줄 피하기"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Не перекрывать панель"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Çubuğu kapatma"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "टास्कबार से बचें"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tránh thanh tác vụ"
+          }
+        }
+      }
+    },
     "Kind": {
       "localizations": {
         "zh-Hans": {
@@ -12417,7 +14235,7 @@
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "Deixe seu endereço de e-mail e sua licença será enviada diretamente para você. Ela continua válida se você trocar de dispositivo ou reinstalar o macOS."
+            "value": "Informe seu endereço de e-mail para receber a licença. Ela continuará válida se você trocar de dispositivo ou reinstalar o macOS."
           }
         },
         "pt-PT": {
@@ -12617,7 +14435,7 @@
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "O licenciamento começa com a versão 1.0. Até lá, o Tungsten Edge é totalmente gratuito, e os usuários fundadores que confirmaram o e-mail receberão uma chave de licença gratuita e permanente."
+            "value": "O licenciamento começa na versão 1.0. Até lá, o Tungsten Edge é gratuito. Quem confirmou o e-mail como usuário fundador receberá uma licença permanente e gratuita."
           }
         },
         "pt-PT": {
@@ -13020,7 +14838,7 @@
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mensagem longa demais"
+            "value": "A mensagem é longa demais"
           }
         },
         "pt-PT": {
@@ -13221,7 +15039,7 @@
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "Minimizar janelas ao ícone do app"
+            "value": "Minimizar janelas no ícone do aplicativo"
           }
         },
         "pt-PT": {
@@ -13523,7 +15341,7 @@
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mova o Tungsten Edge para Aplicativos"
+            "value": "Mova o Tungsten Edge para a pasta Aplicativos."
           }
         },
         "pt-PT": {
@@ -13670,6 +15488,508 @@
         }
       }
     },
+    "The operation can’t be completed because the item “%@” is in use.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "无法完成此操作，因为项目“%@”正在使用中。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The operation can’t be completed because the item “%@” is in use."
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "無法完成此項操作，因為項目「%@」正在使用中。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "項目“%@”が使用中のため、操作を完了できません。"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Der Vorgang konnte nicht abgeschlossen werden, da das Objekt „%@“ in Verwendung ist."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Impossible d’effectuer l’opération car l’élément « %@ » est utilisé."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No se puede completar la operación porque el ítem “%@” está en uso."
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No se puede completar la operación porque el elemento “%@” está en uso."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A operação não pode ser concluída porque o item “%@” está sendo usado."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Não é possível concluir a operação, porque o elemento “%@” está a ser utilizado."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Non posso completare l’operazione perché l’elemento “%@” è in uso."
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "‘%@’ 항목이 사용 중이기 때문에 작업을 완료할 수 없습니다."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Не удается завершить операцию, так как объект «%@» используется."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "“%@” adlı öğe kullanımda olduğu için işlem tamamlanamıyor."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ऑपरेशन पूरा नहीं किया जा सकता है क्योंकि आइटम “%@” उपयोग में है।"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Không thể hoàn thành thao tác vì mục “%@” đang được sử dụng."
+          }
+        }
+      }
+    },
+    "Quit the app, then try again.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "请先退出这个 App，然后再试一次。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Quit the app, then try again."
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "請先結束此App，然後再試一次。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "アプリを終了してから、もう一度お試しください。"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Beende die App und versuch es dann erneut."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Quittez l’app, puis réessayez."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sal de la app e inténtalo de nuevo."
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sal de la app e intenta de nuevo."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Encerre o app e tente novamente."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Saia da aplicação e volte a tentar."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esci dall’app, quindi riprova."
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "앱을 종료한 다음 다시 시도하십시오."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Завершите приложение и повторите попытку."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Uygulamadan çıkın ve yeniden deneyin."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ऐप बंद करें, फिर कोशिश करें।"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hãy thoát ứng dụng rồi thử lại."
+          }
+        }
+      }
+    },
+    "The taskbar kept showing and hiding around full screen": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The taskbar kept showing and hiding around full screen"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "全屏时任务条来回出现、隐藏"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "工作列在全螢幕時反覆顯示與隱藏"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "フルスクリーンの前後でタスクバーの表示と非表示が繰り返されました"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Die Taskleiste wurde beim Vollbild wiederholt ein- und ausgeblendet"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La barre des tâches s’est affichée et masquée à plusieurs reprises en plein écran"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La barra de tareas apareció y se ocultó repetidamente en pantalla completa"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La barra de tareas apareció y se ocultó repetidamente en pantalla completa"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A barra de tarefas ficou aparecendo e desaparecendo em tela cheia"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A barra de tarefas apareceu e desapareceu repetidamente em ecrã completo"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La barra delle applicazioni ha continuato a comparire e scomparire a tutto schermo"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "전체 화면 전후에 작업 표시줄이 반복해서 나타났다 사라졌습니다"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Панель задач постоянно появлялась и скрывалась в полноэкранном режиме"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Görev çubuğu tam ekran sırasında sürekli görünüp gizlendi"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "फ़ुल स्क्रीन के दौरान टास्कबार बार-बार दिखता और छिपता रहा"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Thanh tác vụ liên tục hiện rồi ẩn khi ở chế độ toàn màn hình"
+          }
+        }
+      }
+    },
+    "The windows, permissions and settings Tungsten Edge currently sees. Your home directory is shown as ~.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The windows, permissions and settings Tungsten Edge currently sees. Your home directory is shown as ~."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "钨极现在看到的窗口、权限和设置。主目录显示为 ~。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tungsten Edge目前看到的視窗、權限與設定。個人專屬目錄顯示為 ~。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tungsten Edgeが現在認識しているウインドウ、アクセス権、設定です。ホームディレクトリは ~ と表示されます。"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Die von Tungsten Edge erkannten Fenster, Berechtigungen und Einstellungen. Dein Benutzerordner wird als ~ angezeigt."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Les fenêtres, autorisations et réglages actuellement vus par Tungsten Edge. Le dossier de départ est remplacé par ~."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Las ventanas, permisos y ajustes que ve Tungsten Edge. Tu carpeta de inicio se muestra como ~."
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Las ventanas, permisos y ajustes que ve Tungsten Edge. Tu carpeta de inicio se muestra como ~."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "As janelas, permissões e ajustes que o Tungsten Edge vê no momento. Sua pasta pessoal aparece como ~."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "As janelas, permissões e definições que o Tungsten Edge vê atualmente. A pasta pessoal aparece como ~."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Le finestre, le autorizzazioni e le impostazioni attualmente rilevate da Tungsten Edge. La cartella Inizio appare come ~."
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tungsten Edge가 현재 인식하는 윈도우, 권한 및 설정입니다. 홈 디렉토리는 ~로 표시됩니다."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Окна, разрешения и настройки, которые сейчас видит Tungsten Edge. Домашняя папка отображается как ~."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tungsten Edge’in şu anda gördüğü pencereler, izinler ve ayarlar. Ana klasörünüz ~ olarak gösterilir."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tungsten Edge को अभी दिखाई देने वाली विंडो, अनुमतियाँ और सेटिंग्ज़। आपका होम फ़ोल्डर ~ के रूप में दिखता है।"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Các cửa sổ, quyền và cài đặt Tungsten Edge hiện nhận biết. Thư mục chính được hiển thị bằng ~."
+          }
+        }
+      }
+    },
+    "You can’t eject “%@” because it’s in use.": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "你不能推出“%@”，因为它正在使用中。"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "You can’t eject “%@” because it’s in use."
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "你無法退出「%@」，因為它正在使用中。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "“%@”は使用中のため、取り出せません。"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Das Wechselmedium „%@“ wird gerade verwendet und kann nicht ausgeworfen werden."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Impossible d’éjecter « %@ » car il est utilisé."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "El disco “%@” está en uso y no se puede expulsar."
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "El disco “%@” está en uso y no se puede expulsar."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Você não pode ejetar “%@” porque ele está sendo usado."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O disco “%@” está a ser utilizado e não pode ser ejetado."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Non puoi espellere “%@” perché è in uso."
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "사용 중이기 때문에 ‘%@’을(를) 추출할 수 없습니다."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Диск «%@» используется и не может быть извлечен."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "“%@” kullanımda olduğu için onu çıkaramazsınız."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "आप “%@” बाहर नहीं निकाल सकते हैं क्योंकि वह उपयोग में है।"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bạn không thể tháo “%@” vì đang được sử dụng."
+          }
+        }
+      }
+    },
     "Name": {
       "localizations": {
         "zh-Hans": {
@@ -13766,6 +16086,107 @@
           "stringUnit": {
             "state": "translated",
             "value": "Tên"
+          }
+        }
+      }
+    },
+    "Narrow": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Narrow"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "窄"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "窄"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "狭い"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Schmal"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Étroit"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Estrecho"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Estrecho"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Estreito"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Estreito"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stretto"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "좁게"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Узко"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dar"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "संकीर्ण"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hẹp"
           }
         }
       }
@@ -14171,6 +16592,107 @@
         }
       }
     },
+    "Tungsten Edge hasn't noticed anything unusual in the last two weeks.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tungsten Edge hasn't noticed anything unusual in the last two weeks."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "钨极最近两周没有察觉到异常。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tungsten Edge最近兩週未察覺到異常。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tungsten Edgeは過去2週間、異常を検知していません。"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tungsten Edge hat in den letzten zwei Wochen nichts Ungewöhnliches bemerkt."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tungsten Edge n’a rien remarqué d’inhabituel au cours des deux dernières semaines."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tungsten Edge no ha detectado nada fuera de lo normal en las últimas dos semanas."
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tungsten Edge no detectó nada fuera de lo normal en las últimas dos semanas."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O Tungsten Edge não notou nada fora do comum nas últimas duas semanas."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O Tungsten Edge não detetou nada de invulgar nas últimas duas semanas."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tungsten Edge non ha notato nulla di insolito nelle ultime due settimane."
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tungsten Edge가 지난 2주 동안 이상을 감지하지 않았습니다."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "За последние две недели Tungsten Edge не заметил ничего необычного."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tungsten Edge son iki haftada olağandışı bir şey fark etmedi."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "पिछले दो हफ़्तों में Tungsten Edge ने कुछ भी असामान्य नहीं देखा।"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tungsten Edge không nhận thấy điều gì bất thường trong hai tuần qua."
+          }
+        }
+      }
+    },
     "Not Installed": {
       "localizations": {
         "zh-Hans": {
@@ -14524,7 +17046,7 @@
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "Não há nada a fazer aqui — só um instante."
+            "value": "Aguarde alguns instantes. Não há nada a fazer aqui."
           }
         },
         "pt-PT": {
@@ -14825,7 +17347,7 @@
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "Somente seu endereço de e-mail e a data da primeira abertura são enviados, para confirmar você como usuário fundador. Sem e-mails de marketing."
+            "value": "Somente seu endereço de e-mail e a data da primeira abertura são enviados para confirmar sua condição de usuário fundador. Você não receberá e-mails de marketing."
           }
         },
         "pt-PT": {
@@ -14872,103 +17394,103 @@
         }
       }
     },
-    "Only your message, the contact you enter, the app version, your macOS version, the interface language and the attachments you add (kept for at most 90 days) are sent.": {
-      "comment": "设置窗口 · 反馈披露行（六项）",
+    "Only your message, the contact you enter, the app version, your macOS version, the interface language, the attachments you add (kept for at most 90 days) and diagnostics you choose to attach (app list and window state) are sent.": {
+      "comment": "设置窗口 · 反馈披露行（含可选诊断）",
       "localizations": {
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "只会发送你写的内容、你填写的联系方式、App 版本、macOS 版本、界面语言和你添加的附件（最多保留 90 天）。"
+            "value": "只会发送你写的内容、你填写的联系方式、App 版本、macOS 版本、界面语言、你添加的附件（最多保留 90 天），以及勾选后附上的诊断信息（应用列表与窗口状态）。"
           }
         },
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Only your message, the contact you enter, the app version, your macOS version, the interface language and the attachments you add (kept for at most 90 days) are sent."
+            "value": "Only your message, the contact you enter, the app version, your macOS version, the interface language, the attachments you add (kept for at most 90 days) and diagnostics you choose to attach (app list and window state) are sent."
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "只會傳送你寫的內容、你填寫的聯絡方式、App版本、你的macOS版本、介面語言，以及你加入的附件（最多保留90天）。"
+            "value": "只會傳送你寫的內容、你填寫的聯絡方式、App版本、你的macOS版本、介面語言、你加入的附件（最多保留90天），以及你選擇附上的診斷資訊（App列表與視窗狀態）。"
           }
         },
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "送信されるのは、入力した内容、入力した連絡先、アプリのバージョン、macOSのバージョン、表示言語、追加した添付ファイル（保存期間は最長90日）だけです。"
+            "value": "送信されるのは、入力した内容、入力した連絡先、アプリのバージョン、macOSのバージョン、表示言語、追加した添付ファイル（保存期間は最長90日）、添付を選択した診断情報（アプリの一覧とウインドウの状態）だけです。"
           }
         },
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Gesendet werden nur dein Text, die von dir angegebene Kontaktmöglichkeit, die App-Version, deine macOS-Version, die Sprache der Benutzeroberfläche und die von dir hinzugefügten Anhänge (höchstens 90 Tage gespeichert)."
+            "value": "Gesendet werden nur dein Text, die von dir angegebene Kontaktmöglichkeit, die App-Version, deine macOS-Version, die Sprache der Benutzeroberfläche, die von dir hinzugefügten Anhänge (höchstens 90 Tage gespeichert) und die von dir ausgewählten Diagnoseinformationen (App-Liste und Fensterstatus)."
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Seuls votre message, le contact que vous indiquez, la version de l’app, votre version de macOS, la langue de l’interface et les pièces jointes que vous ajoutez (conservées 90 jours au maximum) sont envoyés."
+            "value": "Seuls votre message, le contact que vous indiquez, la version de l’app, votre version de macOS, la langue de l’interface, les pièces jointes que vous ajoutez (conservées 90 jours au maximum) et les informations de diagnostic que vous choisissez de joindre (liste des apps et état des fenêtres) sont envoyés."
           }
         },
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "Solo se envían tu mensaje, el contacto que indiques, la versión de la app, tu versión de macOS, el idioma de la interfaz y los adjuntos que añadas (se conservan 90 días como máximo)."
+            "value": "Solo se envían tu mensaje, el contacto que indiques, la versión de la app, tu versión de macOS, el idioma de la interfaz, los adjuntos que añadas (se conservan 90 días como máximo) y la información de diagnóstico que elijas adjuntar (lista de apps y estado de las ventanas)."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sólo se envían tu mensaje, el contacto que indiques, la versión de la app, tu versión de macOS, el idioma de la interfaz y los adjuntos que agregues (se conservan 90 días como máximo)."
+            "value": "Sólo se envían tu mensaje, el contacto que indiques, la versión de la app, tu versión de macOS, el idioma de la interfaz, los adjuntos que agregues (se conservan 90 días como máximo) y la información de diagnóstico que elijas adjuntar (lista de apps y estado de las ventanas)."
           }
         },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "Somente sua mensagem, o contato informado, a versão do app, a versão do macOS, o idioma da interface e os anexos que você adicionar (mantidos por no máximo 90 dias) são enviados."
+            "value": "Somente sua mensagem, o contato informado, a versão do app, a versão do macOS, o idioma da interface, os anexos que você adicionar (mantidos por no máximo 90 dias) e as informações de diagnóstico que você escolher anexar (lista de apps e estado das janelas) são enviados."
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Apenas são enviados a sua mensagem, o contacto que indicar, a versão da aplicação, a versão do macOS, o idioma da interface e os anexos que adicionar (conservados durante um máximo de 90 dias)."
+            "value": "Apenas são enviados a sua mensagem, o contacto que indicar, a versão da aplicação, a versão do macOS, o idioma da interface, os anexos que adicionar (conservados durante um máximo de 90 dias) e as informações de diagnóstico que optar por anexar (lista de aplicações e estado das janelas)."
           }
         },
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "Vengono inviati solo il tuo messaggio, il contatto che inserisci, la versione dell’app, la versione di macOS, la lingua dell’interfaccia e gli allegati che aggiungi (conservati per un massimo di 90 giorni)."
+            "value": "Vengono inviati solo il tuo messaggio, il contatto che inserisci, la versione dell’app, la versione di macOS, la lingua dell’interfaccia, gli allegati che aggiungi (conservati per un massimo di 90 giorni) e le informazioni diagnostiche che scegli di allegare (elenco delle app e stato delle finestre)."
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "메시지, 입력한 연락처, 앱 버전, macOS 버전, 인터페이스 언어 및 추가한 첨부 파일(최대 90일 보관)만 전송됩니다."
+            "value": "메시지, 입력한 연락처, 앱 버전, macOS 버전, 인터페이스 언어, 추가한 첨부 파일(최대 90일 보관) 및 첨부하기로 선택한 진단 정보(앱 목록 및 윈도우 상태)만 전송됩니다."
           }
         },
         "ru": {
           "stringUnit": {
             "state": "translated",
-            "value": "Отправляются только Ваше сообщение, указанный контакт, версия приложения, версия macOS, язык интерфейса и добавленные Вами вложения (хранятся не более 90 дней)."
+            "value": "Отправляются только Ваше сообщение, указанный контакт, версия приложения, версия macOS, язык интерфейса, добавленные Вами вложения (хранятся не более 90 дней) и диагностические данные, которые Вы решили приложить (список приложений и состояние окон)."
           }
         },
         "tr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Yalnızca mesajınız, girdiğiniz iletişim bilgisi, uygulama sürümü, macOS sürümünüz, arayüz diliniz ve eklediğiniz ekler (en fazla 90 gün saklanır) gönderilir."
+            "value": "Yalnızca mesajınız, girdiğiniz iletişim bilgisi, uygulama sürümü, macOS sürümünüz, arayüz diliniz, eklediğiniz ekler (en fazla 90 gün saklanır) ve eklemeyi seçtiğiniz tanılama bilgileri (uygulama listesi ve pencere durumu) gönderilir."
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "सिर्फ़ आपका संदेश, आपकी दी गई संपर्क जानकारी, ऐप का संस्करण, आपका macOS संस्करण, इंटरफ़ेस की भाषा और आपके जोड़े गए अटैचमेंट (अधिकतम 90 दिन तक रखे जाते हैं) भेजे जाते हैं।"
+            "value": "सिर्फ़ आपका संदेश, आपकी दी गई संपर्क जानकारी, ऐप का संस्करण, आपका macOS संस्करण, इंटरफ़ेस की भाषा, आपके जोड़े गए अटैचमेंट (अधिकतम 90 दिन तक रखे जाते हैं) और आपकी चुनी हुई डायग्नोस्टिक जानकारी (ऐप की सूची और विंडो की स्थिति) भेजे जाते हैं।"
           }
         },
         "vi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Chỉ những thông tin sau được gửi đi: tin nhắn của bạn, thông tin liên hệ bạn nhập, phiên bản ứng dụng, phiên bản macOS, ngôn ngữ giao diện và các tệp đính kèm bạn thêm (được lưu tối đa 90 ngày)."
+            "value": "Chỉ những thông tin sau được gửi đi: tin nhắn của bạn, thông tin liên hệ bạn nhập, phiên bản ứng dụng, phiên bản macOS, ngôn ngữ giao diện, các tệp đính kèm bạn thêm (được lưu tối đa 90 ngày) và thông tin chẩn đoán bạn chọn đính kèm (danh sách ứng dụng và trạng thái cửa sổ)."
           }
         }
       }
@@ -15126,7 +17648,7 @@
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "Abrir Pasta Aplicativos"
+            "value": "Abrir a Pasta Aplicativos"
           }
         },
         "pt-PT": {
@@ -15527,7 +18049,7 @@
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "Abra os Ajustes do Sistema e vá para Mesa e Dock (no macOS 12, Dock e Barra de Menus)."
+            "value": "Abra os Ajustes do Sistema e acesse Mesa e Dock (no macOS 12, Dock e Barra de Menus)."
           }
         },
         "pt-PT": {
@@ -16330,7 +18852,7 @@
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "Option sozinha ou Option-Shift não é confiável no macOS 15."
+            "value": "No macOS 15, Option sozinha ou combinada com Shift pode não funcionar de forma confiável."
           }
         },
         "pt-PT": {
@@ -16674,106 +19196,6 @@
           "stringUnit": {
             "state": "translated",
             "value": "Đã mua"
-          }
-        }
-      }
-    },
-    "Paste it into a feedback message or send it to us. It contains only the app, system and display details shown below — no personal information.": {
-      "localizations": {
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "可以粘贴到反馈里，或直接发给我们。内容就是下面这些：只有应用、系统和显示器的信息，不含个人信息。"
-          }
-        },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Paste it into a feedback message or send it to us. It contains only the app, system and display details shown below — no personal information."
-          }
-        },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "可以貼到意見回饋裡，或直接傳給我們。內容就是下方這些：只有 App、系統和顯示器的資訊，不含個人資訊。"
-          }
-        },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "フィードバックにペーストするか、そのままお送りください。内容は以下のとおりで、アプリ、システム、ディスプレイの情報のみです。個人情報は含まれません。"
-          }
-        },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Füge sie in eine Feedback-Nachricht ein oder sende sie uns. Sie enthalten nur die unten gezeigten Angaben zu App, System und Displays – keine persönlichen Daten."
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Collez-les dans un message de commentaires ou envoyez-les-nous. Elles ne contiennent que les détails ci-dessous sur l’app, le système et les écrans — aucune information personnelle."
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Pégala en un mensaje de comentarios o envíanosla. Solo contiene los datos de la app, el sistema y las pantallas que se muestran abajo; ninguna información personal."
-          }
-        },
-        "es-419": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Pégala en un mensaje de comentarios o envíanosla. Solo contiene los datos de la app, el sistema y las pantallas que se muestran abajo; ninguna información personal."
-          }
-        },
-        "pt-BR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Cole em uma mensagem de feedback ou envie para nós. Contém apenas os detalhes do app, do sistema e das telas mostrados abaixo — nenhuma informação pessoal."
-          }
-        },
-        "pt-PT": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Cole numa mensagem de comentários ou envie-nos. Contém apenas os detalhes da app, do sistema e dos ecrãs mostrados abaixo — nenhuma informação pessoal."
-          }
-        },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Incollale in un messaggio di feedback o inviacele. Contengono solo i dettagli su app, sistema e schermi mostrati qui sotto: nessuna informazione personale."
-          }
-        },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "피드백 메시지에 붙여넣거나 저희에게 보내 주세요. 아래에 보이는 앱, 시스템, 디스플레이 정보만 들어 있으며 개인 정보는 포함되지 않습니다."
-          }
-        },
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Вставьте эту информацию в сообщение с отзывом или отправьте нам. Она содержит только сведения о приложении, системе и дисплеях, показанные ниже, — никаких персональных данных."
-          }
-        },
-        "tr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Bunu bir geri bildirim mesajına yapıştırın veya bize gönderin. Yalnızca aşağıda gösterilen uygulama, sistem ve ekran bilgilerini içerir — kişisel bilgi içermez."
-          }
-        },
-        "hi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "इसे फ़ीडबैक संदेश में पेस्ट करें या हमें भेजें। इसमें सिर्फ़ नीचे दिखाई गई ऐप, सिस्टम और डिस्प्ले की जानकारी है — कोई निजी जानकारी नहीं।"
-          }
-        },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Hãy dán thông tin này vào tin nhắn phản hồi hoặc gửi cho chúng tôi. Thông tin chỉ gồm chi tiết về ứng dụng, hệ thống và màn hình hiển thị bên dưới — không có thông tin cá nhân."
           }
         }
       }
@@ -17432,7 +19854,7 @@
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "Antecipar transições de tela cheia para evitar cintilação da barra de tarefas"
+            "value": "Antecipar transições para tela cheia para evitar que a Barra de Tarefas pisque"
           }
         },
         "pt-PT": {
@@ -17634,7 +20056,7 @@
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pressione ⌥⌘D a qualquer momento — é o atalho do próprio macOS para mostrar e ocultar o Dock. Você também pode alterar depois como o Dock é mostrado, no item do Tungsten Edge na barra de menus."
+            "value": "Pressione ⌥⌘D a qualquer momento para mostrar ou ocultar o Dock. Esse é o atalho padrão do macOS para essa função. Você também pode alterar essa configuração posteriormente pelo menu do Tungsten Edge na barra de menus."
           }
         },
         "pt-PT": {
@@ -17781,6 +20203,107 @@
         }
       }
     },
+    "Problems Tungsten Edge doesn't notice itself, such as an extra cell, won't appear here. If you see one, click Copy Report while it's still on screen.": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Problems Tungsten Edge doesn't notice itself, such as an extra cell, won't appear here. If you see one, click Copy Report while it's still on screen."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "多一格这类钨极自己没察觉的问题不会出现在这里；遇到时请趁问题还在屏幕上点「复制报告」。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tungsten Edge未自行偵測到的問題（例如多出一格）不會顯示在此。若你看到這類問題，請趁它還在螢幕上時按一下「拷貝報告」。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "余分なセルなど、Tungsten Edge自身が検知できない問題はここには表示されません。見つけた場合は、画面に残っている間に「レポートをコピー」をクリックしてください。"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Probleme, die Tungsten Edge selbst nicht erkennt, etwa eine zusätzliche Zelle, erscheinen hier nicht. Klicke auf „Bericht kopieren“, solange das Problem noch auf dem Bildschirm zu sehen ist."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Les problèmes que Tungsten Edge ne détecte pas lui-même, comme une case en trop, n’apparaissent pas ici. Si vous en voyez un, cliquez sur « Copier le rapport » tant qu’il est encore à l’écran."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Los problemas que Tungsten Edge no detecta, como una casilla de más, no aparecen aquí. Si ves uno, haz clic en «Copiar informe» mientras siga en pantalla."
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Los problemas que Tungsten Edge no detecta, como una casilla de más, no aparecen aquí. Si ves uno, haz clic en «Copiar informe» mientras siga en pantalla."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Problemas que o Tungsten Edge não detecta, como uma célula extra, não aparecem aqui. Se encontrar um, clique em “Copiar relatório” enquanto ele ainda estiver na tela."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Problemas que o Tungsten Edge não deteta, como uma célula a mais, não aparecem aqui. Se encontrar um, clique em “Copiar relatório” enquanto ainda estiver no ecrã."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "I problemi che Tungsten Edge non rileva da sé, come una casella in più, non compaiono qui. Se ne vedi uno, fai clic su “Copia rapporto” mentre è ancora sullo schermo."
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "칸이 하나 더 생기는 등 Tungsten Edge가 스스로 감지하지 못한 문제는 여기에 표시되지 않습니다. 이런 문제가 보이면 화면에 남아 있을 때 ‘보고서 복사’를 클릭하세요."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Проблемы, которые Tungsten Edge не замечает сам, например лишняя ячейка, здесь не появятся. Если вы заметили такую проблему, нажмите «Скопировать отчёт», пока она ещё видна на экране."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fazladan bir hücre gibi Tungsten Edge’in kendisinin fark etmediği sorunlar burada görünmez. Böyle bir sorun görürseniz ekranda görünürken “Raporu Kopyala”ya tıklayın."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "एक अतिरिक्त सेल जैसी समस्याएँ, जिन्हें Tungsten Edge ख़ुद नहीं पहचानता, यहाँ नहीं दिखेंगी। ऐसी समस्या दिखे तो उसके स्क्रीन पर रहते ही “रिपोर्ट कॉपी करें” पर क्लिक करें।"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Các sự cố mà Tungsten Edge không tự phát hiện, như một ô thừa, sẽ không xuất hiện ở đây. Nếu thấy sự cố như vậy, hãy bấm “Sao chép báo cáo” khi sự cố vẫn còn trên màn hình."
+          }
+        }
+      }
+    },
     "Putting the windows it moved back where they were.": {
       "localizations": {
         "zh-Hans": {
@@ -17834,7 +20357,7 @@
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "Devolvendo ao lugar original as janelas que foram movidas."
+            "value": "Restaurando as janelas às posições originais."
           }
         },
         "pt-PT": {
@@ -18235,7 +20758,7 @@
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "Encontrou um problema ou teve uma ideia? Escreva para nós aqui."
+            "value": "Encontrou um problema ou teve uma ideia? Escreva para nós por aqui."
           }
         },
         "pt-PT": {
@@ -18378,6 +20901,410 @@
           "stringUnit": {
             "state": "translated",
             "value": "Thư mục gần đây"
+          }
+        }
+      }
+    },
+    "Event Log": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Event Log"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "运行记录"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "執行記錄"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "動作記録"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ereignisprotokoll"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Journal des événements"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Registro de eventos"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Registro de eventos"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Registro de eventos"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Registo de eventos"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Registro eventi"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "동작 기록"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Журнал событий"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Olay Günlüğü"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "इवेंट लॉग"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nhật ký sự kiện"
+          }
+        }
+      }
+    },
+    "%d in the last two weeks": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%d in the last two weeks"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "最近两周 %d 条"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "最近兩週%d筆"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "過去2週間で%d件"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%d in den letzten zwei Wochen"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%d au cours des deux dernières semaines"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%d en las últimas dos semanas"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%d en las últimas dos semanas"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%d nas últimas duas semanas"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%d nas últimas duas semanas"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%d nelle ultime due settimane"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "지난 2주간 %d건"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%d за последние две недели"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Son iki haftada %d"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "पिछले दो हफ़्तों में %d"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%d mục trong hai tuần qua"
+          }
+        }
+      }
+    },
+    "Fixed automatically": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fixed automatically"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已自动处理"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已自動處理"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "自動で修正済み"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Automatisch behoben"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Corrigé automatiquement"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Corregido automáticamente"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Corregido automáticamente"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Corrigido automaticamente"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Corrigido automaticamente"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Risolto automaticamente"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "자동으로 처리됨"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Исправлено автоматически"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Otomatik düzeltildi"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "अपने-आप ठीक किया गया"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đã tự động xử lý"
+          }
+        }
+      }
+    },
+    "Recorded": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Recorded"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已记录"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已記錄"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "記録済み"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Protokolliert"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Enregistré"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Registrado"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Registrado"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Registrado"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Registado"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Registrato"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "기록됨"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Записано"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kaydedildi"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "दर्ज किया गया"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đã ghi lại"
           }
         }
       }
@@ -18779,6 +21706,107 @@
           "stringUnit": {
             "state": "translated",
             "value": "Xóa khỏi thanh tác vụ"
+          }
+        }
+      }
+    },
+    "Reset": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reset"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "恢复默认"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "回復預設"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "デフォルトに戻す"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zurücksetzen"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Réinitialiser"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Restablecer"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Restablecer"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Redefinir"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Repor"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ripristina"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "재설정"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Сбросить"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sıfırla"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "रीसेट करें"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đặt lại"
           }
         }
       }
@@ -19338,7 +22366,7 @@
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "Restaurando janelas…"
+            "value": "Restaurando as janelas…"
           }
         },
         "pt-PT": {
@@ -20905,7 +23933,7 @@
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "用横条标记当前窗口"
+            "value": "焦点横条"
           }
         },
         "zh-Hant": {
@@ -21094,6 +24122,106 @@
         }
       }
     },
+    "Name on Hover": {
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "悬停名称"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Name on Hover"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "停留顯示名稱"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "アプリ名を表示"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Name beim Zeigen"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nom au survol"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nombre al pasar"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nombre al pasar"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nome ao passar"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nome ao pousar"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nome al passaggio"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "앱 이름 보기"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Имя при наведении"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Üzerine gelince ad"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "नाम दिखाएँ"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tên khi di chuột"
+          }
+        }
+      }
+    },
     "Show in Finder": {
       "localizations": {
         "zh-Hans": {
@@ -21248,7 +24376,7 @@
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "Modo de Tela Única ou Várias Telas"
+            "value": "Modo de Tela Única ou Múltiplas Telas"
           }
         },
         "pt-PT": {
@@ -21295,103 +24423,103 @@
         }
       }
     },
-    "Show/hide taskbar shortcut": {
+    "Show/hide taskbar": {
       "comment": "设置窗口 · 显隐快捷键",
       "localizations": {
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "显隐 Dock 栏快捷键"
+            "value": "显隐 Dock 栏"
           }
         },
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Show/hide taskbar shortcut"
+            "value": "Show/hide taskbar"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "工作列顯示／隱藏快速鍵"
+            "value": "顯示／隱藏工作列"
           }
         },
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "タスクバーの表示/非表示ショートカット"
+            "value": "タスクバーの表示/非表示"
           }
         },
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kurzbefehl zum Ein- und Ausblenden der Taskleiste"
+            "value": "Taskleiste ein-/ausblenden"
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Raccourci afficher/masquer la barre des tâches"
+            "value": "Afficher/masquer la barre des tâches"
           }
         },
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "Atajo para mostrar u ocultar la barra de tareas"
+            "value": "Mostrar u ocultar la barra de tareas"
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Atajo para mostrar u ocultar la barra de tareas"
+            "value": "Mostrar u ocultar la barra de tareas"
           }
         },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "Atalho para mostrar/ocultar a barra de tarefas"
+            "value": "Atalho para mostrar ou ocultar a Barra de Tarefas"
           }
         },
         "pt-PT": {
           "stringUnit": {
             "state": "translated",
-            "value": "Atalho para mostrar/ocultar a barra de tarefas"
+            "value": "Mostrar/ocultar a barra de tarefas"
           }
         },
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "Scorciatoia mostra/nascondi barra"
+            "value": "Mostra/nascondi barra"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "작업 표시줄 보기/가리기 단축키"
+            "value": "작업 표시줄 보기/가리기"
           }
         },
         "ru": {
           "stringUnit": {
             "state": "translated",
-            "value": "Сочетание клавиш для показа/скрытия панели задач"
+            "value": "Показать/скрыть панель задач"
           }
         },
         "tr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Görev çubuğunu gösterme/gizleme kestirmesi"
+            "value": "Görev çubuğunu göster/gizle"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "टास्कबार दिखाने/छिपाने का शॉर्टकट"
+            "value": "टास्कबार दिखाएँ/छिपाएँ"
           }
         },
         "vi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Phím tắt hiển thị/ẩn thanh tác vụ"
+            "value": "Hiển thị/ẩn thanh tác vụ"
           }
         }
       }
@@ -21550,7 +24678,7 @@
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "Não é possível acessar alguns itens. Permita que o Tungsten Edge acesse a pasta deles nos ajustes de privacidade do seu Mac."
+            "value": "Não é possível acessar alguns itens. Permita que o Tungsten Edge acesse a pasta onde eles estão nos ajustes de privacidade do Mac."
           }
         },
         "pt-PT": {
@@ -21851,7 +24979,7 @@
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "Dê uma estrela ao Tungsten Edge no GitHub — um jeito gratuito de ajudar a melhorá-lo."
+            "value": "Dê uma estrela ao Tungsten Edge no GitHub. É uma forma gratuita de ajudar a melhorar o aplicativo."
           }
         },
         "pt-PT": {
@@ -22601,6 +25729,107 @@
         }
       }
     },
+    "System Settings > Privacy & Security > Device Control and Data Access": {
+      "comment": "macOS 27+ 的权限路径，必须与英文系统界面的原词一致",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "系统设置的“隐私与安全性 > 设备控制和数据访问”"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "System Settings > Privacy & Security > Device Control and Data Access"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "系統設定的「隱私權與安全性」>「裝置控制和資料取用」"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "システム設定 > プライバシーとセキュリティ > デバイスの制御とデータへのアクセス"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Systemeinstellungen > Datenschutz & Sicherheit > Gerätesteuerung und Datenzugriff"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Réglages Système > Confidentialité et sécurité > Contrôle de l’appareil et accès aux données"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ajustes del Sistema > Privacidad y seguridad > Control de dispositivos y acceso a datos"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Configuración del Sistema > Privacidad y seguridad > Control de dispositivos y acceso a los datos"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ajustes do Sistema > Privacidade e Segurança > Controle do Dispositivo e Acesso a Dados"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Definições do Sistema > Privacidade e segurança > Controlo do dispositivo e acesso a dados"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Impostazioni di Sistema > Privacy e sicurezza > Controllo del dispositivo e accesso ai dati"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "시스템 설정 > 개인정보 보호 및 보안 > 기기 제어 및 데이터 접근"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "«Системные настройки» > «Конфиденциальность и безопасность» > «Управление устройством и доступ к данным»"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sistem Ayarları > Gizlilik ve Güvenlik > Aygıt Denetimi ve Veri Erişimi"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "सिस्टम सेटिंग > गोपनीयता और सुरक्षा > डिवाइस नियंत्रण और डेटा ऐक्सेस"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cài đặt hệ thống > Quyền riêng tư & Bảo mật > Điều khiển thiết bị và truy cập dữ liệu"
+          }
+        }
+      }
+    },
     "Taskbar": {
       "comment": "钨极自己的窗口在窗口列表里的标题兜底（WindowDisplayTitle）",
       "localizations": {
@@ -22857,7 +26086,7 @@
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "Obrigado — lemos todas as mensagens."
+            "value": "Agradecemos — lemos todas as mensagens."
           }
         },
         "pt-PT": {
@@ -22957,7 +26186,7 @@
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "O Dock (⌥⌘D para mostrar/ocultar)"
+            "value": "O Dock (⌥⌘D para mostrar ou ocultar)"
           }
         },
         "pt-PT": {
@@ -23201,6 +26430,107 @@
           "stringUnit": {
             "state": "translated",
             "value": "Máy chủ không chấp nhận"
+          }
+        }
+      }
+    },
+    "Its windows couldn't be read for a while; its cells may have lagged": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Its windows couldn't be read for a while; its cells may have lagged"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "曾暂时读不到它的窗口，格子可能没及时更新"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "曾暫時無法讀取其視窗，格子可能未及時更新"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "一時的にウインドウを読み取れなかったため、セルの更新が遅れた可能性があります"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Die Fenster konnten eine Weile nicht gelesen werden; die Zellen wurden möglicherweise verspätet aktualisiert"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ses fenêtres n’ont pas pu être lues pendant un moment ; ses cases n’ont peut-être pas été actualisées à temps"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No se pudieron leer sus ventanas durante un tiempo; puede que sus casillas no se hayan actualizado a tiempo"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No se pudieron leer sus ventanas por un momento; puede que sus casillas no se hayan actualizado a tiempo"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Não foi possível ler as janelas por um tempo; as células podem não ter sido atualizadas a tempo"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Não foi possível ler as janelas durante algum tempo; as células podem não ter sido atualizadas a tempo"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Per un po’ non è stato possibile leggere le sue finestre; le caselle potrebbero non essersi aggiornate in tempo"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "잠시 윈도우를 읽을 수 없어 해당 칸이 제때 업데이트되지 않았을 수 있습니다"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Некоторое время не удавалось прочитать окна приложения; его ячейки могли обновиться с задержкой"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pencereleri bir süre okunamadı; hücreleri zamanında güncellenmemiş olabilir"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "कुछ समय तक इसकी विंडो पढ़ी नहीं जा सकीं; इसकी सेल समय पर अपडेट नहीं हुई होंगी"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Không đọc được cửa sổ của ứng dụng trong một lúc; các ô có thể chưa được cập nhật kịp thời"
           }
         }
       }
@@ -23561,7 +26891,7 @@
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "O serviço de feedback está temporariamente indisponível. Tente novamente mais tarde ou envie um e-mail para support@tungstenedge.app."
+            "value": "O serviço de feedback está temporariamente indisponível. Tente novamente mais tarde ou escreva para support@tungstenedge.app."
           }
         },
         "pt-PT": {
@@ -23763,7 +27093,7 @@
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "A mudança de idioma tem efeito depois que o Tungsten Edge for reiniciado."
+            "value": "A alteração de idioma entrará em vigor quando o Tungsten Edge for reiniciado."
           }
         },
         "pt-PT": {
@@ -23864,7 +27194,7 @@
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "A tela vai piscar uma vez ao aplicar isto."
+            "value": "A tela piscará uma vez quando você aplicar esta configuração."
           }
         },
         "pt-PT": {
@@ -24064,7 +27394,7 @@
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "O servidor de inscrição retornou o código de estado %d."
+            "value": "O servidor de inscrição retornou o código de status %d."
           }
         },
         "pt-PT": {
@@ -24264,7 +27594,7 @@
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "Este endereço já está na lista. Sua licença será enviada diretamente para ele."
+            "value": "Este endereço já está cadastrado. Enviaremos a licença diretamente para ele."
           }
         },
         "pt-PT": {
@@ -24465,7 +27795,7 @@
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "Esta cópia está sendo executada a partir de um local temporário ou somente leitura."
+            "value": "Esta cópia está sendo executada de um local temporário ou somente leitura."
           }
         },
         "pt-PT": {
@@ -24566,7 +27896,7 @@
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "Esta tecla não pode ser usada como tecla do atalho."
+            "value": "Esta tecla não pode ser usada como atalho."
           }
         },
         "pt-PT": {
@@ -24666,7 +27996,7 @@
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "Esta chave de licença não é válida. Copie a chave inteira do seu e-mail e cole-a novamente."
+            "value": "Esta chave de licença é inválida. Copie-a inteira do e-mail e cole-a novamente."
           }
         },
         "pt-PT": {
@@ -24766,7 +28096,7 @@
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "Isso levará apenas um instante."
+            "value": "Isso levará alguns instantes."
           }
         },
         "pt-PT": {
@@ -24866,7 +28196,7 @@
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tempo esgotado durante a leitura"
+            "value": "A leitura excedeu o tempo limite"
           }
         },
         "pt-PT": {
@@ -24967,7 +28297,7 @@
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "Para que a barra de tarefas não pisque ao entrar em tela cheia, o Tungsten Edge precisa ocultá-la antes que sua ação chegue ao app. Por isso, ele monitora em todo o sistema os cliques com o botão esquerdo, as teclas pressionadas e os gestos do trackpad, e reconhece apenas quatro deles: o botão verde da janela, Control-Command-F, Control-seta para a esquerda/direita e o gesto de passar três dedos na horizontal. O que você digita nunca é gravado, registrado nem enviado para lugar nenhum. Desativar esta opção desliga completamente esse monitoramento."
+            "value": "Para evitar que a barra de tarefas pisque quando você muda para tela cheia, o Tungsten Edge precisa ocultá-la antes que sua ação chegue ao aplicativo. Por isso, monitora cliques com o botão esquerdo, teclas pressionadas e gestos do trackpad em todo o sistema, mas reconhece apenas quatro ações: o botão verde da janela, Control-Command-F, Control-Seta para a esquerda/direita e o gesto horizontal de três dedos. O que você digita nunca é gravado, registrado nem enviado. Ao desativar esta opção, o monitoramento é interrompido por completo."
           }
         },
         "pt-PT": {
@@ -25068,7 +28398,7 @@
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "A cota de anexos de hoje foi atingida. Remova os anexos para enviar só o texto, tente novamente amanhã ou envie um e-mail para support@tungstenedge.app."
+            "value": "O limite diário de anexos foi atingido. Remova-os para enviar somente o texto, tente novamente amanhã ou escreva para support@tungstenedge.app."
           }
         },
         "pt-PT": {
@@ -25472,7 +28802,7 @@
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tungsten Edge (%@ para mostrar/ocultar)"
+            "value": "Tungsten Edge (%@ para mostrar ou ocultar)"
           }
         },
         "pt-PT": {
@@ -25572,7 +28902,7 @@
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "O Tungsten Edge ainda está em execução. Você pode tentar novamente."
+            "value": "O Tungsten Edge ainda está em execução. Tente novamente."
           }
         },
         "pt-PT": {
@@ -25673,7 +29003,7 @@
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "O Tungsten Edge acabou de perder a permissão de Acessibilidade, então a barra de tarefas foi recolhida. Ative o Tungsten Edge novamente em %@."
+            "value": "O Tungsten Edge perdeu a permissão de acessibilidade e, por isso, a barra de tarefas foi ocultada. Ative novamente a permissão do Tungsten Edge em %@."
           }
         },
         "pt-PT": {
@@ -25816,6 +29146,107 @@
           "stringUnit": {
             "state": "translated",
             "value": "Tungsten Edge cần quyền này để đọc và quản lý các cửa sổ của bạn."
+          }
+        }
+      }
+    },
+    "An extra cell appeared": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "An extra cell appeared"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "出现过一个多余的格子"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "曾出現一個多餘的格子"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "余分なセルが表示されました"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eine überzählige Zelle wurde angezeigt"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Une case en trop est apparue"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apareció una casilla de más"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apareció una casilla de más"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apareceu uma célula extra"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apareceu uma célula a mais"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "È comparsa una casella in più"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "불필요한 칸이 나타났습니다"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Появилась лишняя ячейка"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fazladan bir hücre göründü"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "एक अतिरिक्त सेल दिखाई दी"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đã xuất hiện một ô thừa"
           }
         }
       }
@@ -25973,7 +29404,7 @@
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "O Tungsten Edge será reiniciado sozinho assim que você conceder a permissão novamente."
+            "value": "O Tungsten Edge será reiniciado automaticamente assim que você conceder a permissão novamente."
           }
         },
         "pt-PT": {
@@ -26275,7 +29706,7 @@
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ative o Tungsten Edge em %@. Esta janela se fecha sozinha quando você fizer isso, e a barra de tarefas termina de iniciar."
+            "value": "Ative o Tungsten Edge em %@. Esta janela será fechada automaticamente quando você fizer isso, e a barra de tarefas terminará de carregar."
           }
         },
         "pt-PT": {
@@ -26477,7 +29908,7 @@
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "Use pelo menos uma das teclas Command, Control ou Option."
+            "value": "Use pelo menos uma destas teclas: Command, Control ou Option."
           }
         },
         "pt-PT": {
@@ -26980,7 +30411,7 @@
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "Vídeo grande demais"
+            "value": "O vídeo é grande demais"
           }
         },
         "pt-PT": {
@@ -27180,7 +30611,7 @@
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "Quer o Dock de volta?"
+            "value": "Quer restaurar o Dock?"
           }
         },
         "pt-PT": {
@@ -27382,7 +30813,7 @@
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "O que o Tungsten Edge deveria adicionar ou melhorar? Conte como você o usaria."
+            "value": "O que o Tungsten Edge poderia adicionar ou melhorar? Conte como você usaria esse recurso."
           }
         },
         "pt-PT": {
@@ -27483,7 +30914,7 @@
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "O que deu errado? O que você estava fazendo quando aconteceu? Cole aqui qualquer detalhe que possa ajudar."
+            "value": "O que aconteceu? O que você estava fazendo nesse momento? Inclua detalhes que possam ajudar."
           }
         },
         "pt-PT": {
@@ -27526,6 +30957,208 @@
           "stringUnit": {
             "state": "translated",
             "value": "Đã xảy ra lỗi gì? Bạn đã làm gì khi sự cố xảy ra? Hãy dán mọi chi tiết có thể hữu ích."
+          }
+        }
+      }
+    },
+    "Wide": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wide"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "宽"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "寬"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "広い"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Breit"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Large"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ancho"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ancho"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Largo"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Largo"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Largo"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "넓게"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Широко"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Geniş"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "चौड़ा"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rộng"
+          }
+        }
+      }
+    },
+    "Window label width": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Window label width"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "窗口标签宽度"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "視窗標籤寬度"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ウインドウラベルの幅"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Breite der Fenstertitel"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Largeur des titres de fenêtres"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ancho de las etiquetas de ventana"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ancho de las etiquetas de ventana"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Largura dos rótulos de janela"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Largura das etiquetas de janela"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Larghezza delle etichette delle finestre"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "윈도우 레이블 너비"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ширина названий окон"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pencere etiketi genişliği"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "विंडो लेबल की चौड़ाई"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Độ rộng nhãn cửa sổ"
           }
         }
       }
@@ -27584,7 +31217,7 @@
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "Escreva algo primeiro."
+            "value": "Escreva uma mensagem para continuar."
           }
         },
         "pt-PT": {
@@ -27685,7 +31318,7 @@
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "Você pode anexar até 3 arquivos. Remova um primeiro."
+            "value": "Você pode anexar até 3 arquivos. Remova um deles para continuar."
           }
         },
         "pt-PT": {
@@ -27887,7 +31520,7 @@
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sua mensagem ou seus anexos não foram aceitos. Tente encurtar a mensagem ou usar outro arquivo, ou envie um e-mail para support@tungstenedge.app."
+            "value": "O servidor não aceitou sua mensagem ou os anexos. Tente encurtar a mensagem, usar outro arquivo ou escrever para support@tungstenedge.app."
           }
         },
         "pt-PT": {
@@ -28087,7 +31720,7 @@
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "Inscrição concluída. Quando o licenciamento começar, sua licença chegará direto à sua caixa de entrada."
+            "value": "Sua inscrição foi registrada. Quando o licenciamento começar, enviaremos sua licença diretamente para sua caixa de entrada."
           }
         },
         "pt-PT": {
@@ -28188,7 +31821,7 @@
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "Você enviou mensagens demais em pouco tempo. Tente novamente daqui a pouco — sua mensagem e seus anexos continuam aqui."
+            "value": "Você enviou muitas mensagens em pouco tempo. Tente novamente daqui a alguns instantes. Sua mensagem e seus anexos continuam aqui."
           }
         },
         "pt-PT": {
@@ -28288,7 +31921,7 @@
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "O macOS associa a permissão de Acessibilidade a uma cópia específica de um app. Esta cópia está em execução a partir de um local temporário ou somente leitura, portanto ativar o interruptor não terá efeito — e o registro da permissão continua nos Ajustes do Sistema depois que a imagem de disco é ejetada. Arraste o Tungsten Edge para a pasta Aplicativos e abra-o de lá."
+            "value": "O macOS associa a permissão de Acessibilidade a uma cópia específica do aplicativo. Esta cópia está sendo executada de um local temporário ou somente leitura; por isso, ativar o interruptor não terá efeito, e o registro da permissão continuará nos Ajustes do Sistema após ejetar a imagem de disco. Arraste o Tungsten Edge para a pasta Aplicativos e abra-o de lá."
           }
         },
         "pt-PT": {
@@ -28389,7 +32022,7 @@
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "you@example.com"
+            "value": "seu@email.com"
           }
         },
         "pt-PT": {
@@ -28836,6 +32469,312 @@
           "stringUnit": {
             "state": "translated",
             "value": "Mở trong Finder để xem phần còn lại"
+          }
+        }
+      }
+    },
+    "Restart to Update to %@…": {
+      "comment": "状态栏菜单项：新版已在后台下好时，「安装 %@…」那行换成这句；点了打开更新窗，主按钮即重启安装",
+      "extractionState": "manual",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "重启以更新到 %@…"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Restart to Update to %@…"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "重新啟動以更新至%@⋯"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "再起動して%@にアップデート…"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Neu starten und auf %@ aktualisieren …"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Redémarrer pour passer à %@…"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reiniciar para actualizar a %@…"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reiniciar para actualizar a %@…"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reiniciar para atualizar para %@…"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reiniciar para atualizar para %@…"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Riavvia per aggiornare a %@…"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "재시작하여 %@(으)로 업데이트…"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Перезапустить и обновить до %@…"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Yeniden başlat ve güncelle: %@…"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ पर अपडेट करने के लिए रीस्टार्ट करें…"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Khởi động lại để cập nhật lên %@…"
+          }
+        }
+      }
+    },
+    "Restart to update to %@ — update downloaded": {
+      "comment": "菜单项的辅助功能描述：红点 VoiceOver 念不出来，用这句代替（新版已下好）",
+      "extractionState": "manual",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "重启以更新到 %@ — 更新已下载"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Restart to update to %@ — update downloaded"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "重新啟動以更新至%@——更新已下載"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "再起動して%@にアップデート — ダウンロード済み"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Neu starten und auf %@ aktualisieren – Update geladen"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Redémarrer pour passer à %@ — mise à jour téléchargée"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reiniciar para actualizar a %@: actualización descargada"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reiniciar para actualizar a %@: actualización descargada"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reiniciar para atualizar para %@ — atualização baixada"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reiniciar para atualizar para %@ – atualização transferida"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Riavvia per aggiornare a %@: aggiornamento scaricato"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "재시작하여 %@(으)로 업데이트 — 업데이트 다운로드됨"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Перезапустить и обновить до %@ — обновление загружено"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Yeniden başlat ve güncelle: %@ — güncelleme indirildi"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ पर अपडेट करने के लिए रीस्टार्ट करें — अपडेट डाउनलोड हो चुका है"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Khởi động lại để cập nhật lên %@ — đã tải xong bản cập nhật"
+          }
+        }
+      }
+    },
+    "Download and install updates automatically": {
+      "comment": "设置窗口「关于」区，「自动检查更新」下面。关掉就回到每次先问再下载；「并安装」不能省：下好的更新在退出钨极时一定会装上。",
+      "extractionState": "manual",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "自动下载并安装更新"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Download and install updates automatically"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "自動下載並安裝更新"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "アップデートを自動でダウンロードしてインストール"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Updates automatisch laden und installieren"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Télécharger et installer automatiquement les mises à jour"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Descargar e instalar actualizaciones automáticamente"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Descargar e instalar actualizaciones automáticamente"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Baixar e instalar atualizações automaticamente"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Transferir e instalar atualizações automaticamente"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scarica e installa automaticamente gli aggiornamenti"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "자동으로 업데이트 다운로드 및 설치"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Автоматически загружать и устанавливать обновления"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Güncellemeleri otomatik olarak indir ve yükle"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "अपडेट ऑटोमैटिकली डाउनलोड और इंस्टॉल करें"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tự động tải xuống và cài đặt bản cập nhật"
           }
         }
       }

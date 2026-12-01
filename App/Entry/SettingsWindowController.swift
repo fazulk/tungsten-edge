@@ -21,21 +21,31 @@ final class SettingsWindowController: NSObject, NSWindowDelegate {
     /// Feedback drafts outlive the window for the same reason: closing drops the host, and with
     /// it every `@State`. Deliberately not persisted across launches.
     private let feedbackDraft = FeedbackDraftState()
+    private var diagnosticsSession: DiagnosticsSession?
+    private let collectDiagnostics: (Bool, @escaping (String) -> Void) -> Void
 
     init(
         store: AppSettingsStore,
         coordinator: SettingsCoordinator,
         licenseStore: LicenseStore,
+        collectDiagnostics: @escaping (Bool, @escaping (String) -> Void) -> Void,
         onShowWelcomeGuide: @escaping () -> Void
     ) {
         self.store = store
         self.coordinator = coordinator
         self.licenseStore = licenseStore
+        self.collectDiagnostics = collectDiagnostics
         self.onShowWelcomeGuide = onShowWelcomeGuide
     }
 
     func present() {
         let window = window ?? makeWindow()
+        let diagnostics = diagnosticsSession ?? DiagnosticsSession()
+        diagnosticsSession = diagnostics
+        if feedbackDraft.includesDiagnostics, diagnostics.report == nil, !diagnostics.collectionFailed {
+            diagnostics.collect(using: collectDiagnostics)
+        }
+        if tabState.selected == .diagnostics { diagnostics.loadIssues() }
         if let closedFrame {
             window.setFrame(closedFrame, display: false)
             self.closedFrame = nil
@@ -47,6 +57,8 @@ final class SettingsWindowController: NSObject, NSWindowDelegate {
                 licenseStore: licenseStore,
                 tabState: tabState,
                 feedbackDraft: feedbackDraft,
+                diagnostics: diagnostics,
+                collectDiagnostics: collectDiagnostics,
                 onShowWelcomeGuide: onShowWelcomeGuide
             )
         )
@@ -75,6 +87,26 @@ final class SettingsWindowController: NSObject, NSWindowDelegate {
             }
             .store(in: &sessionSubscriptions)
 
+        // Expanding the event log on the diagnostics pane grows it in place.
+        diagnostics.$issuesExpanded
+            .dropFirst()
+            .removeDuplicates()
+            .sink { [weak self] _ in
+                DispatchQueue.main.async { self?.resizeToFitKeepingTopEdge() }
+            }
+            .store(in: &sessionSubscriptions)
+
+        feedbackDraft.$includesDiagnostics
+            .dropFirst()
+            .removeDuplicates()
+            .sink { [weak self] _ in
+                DispatchQueue.main.async {
+                    guard self?.tabState.selected == .feedback else { return }
+                    self?.resizeToFitKeepingTopEdge()
+                }
+            }
+            .store(in: &sessionSubscriptions)
+
         resizeToFitKeepingTopEdge()
         repairPlacement(isFirstPresentation: !hasPresented)
         hasPresented = true
@@ -89,7 +121,10 @@ final class SettingsWindowController: NSObject, NSWindowDelegate {
 
     func windowWillClose(_ notification: Notification) {
         guard let window, notification.object as? NSWindow === window else { return }
+        coordinator.endLayoutEditing()
         closedFrame = window.frame
+        diagnosticsSession?.close()
+        diagnosticsSession = nil
         sessionSubscriptions.removeAll()
         window.contentView = NSView()
         hostingView = nil
@@ -99,8 +134,9 @@ final class SettingsWindowController: NSObject, NSWindowDelegate {
     /// A window losing key keeps its first responder, so a recorder left recording would still
     /// be recording when the user clicks back and swallow the next ⌘W as the new hot key.
     func windowDidResignKey(_ notification: Notification) {
-        guard let window, notification.object as? NSWindow === window,
-              window.firstResponder is HotKeyRecorderNSView else { return }
+        guard let window, notification.object as? NSWindow === window else { return }
+        coordinator.endLayoutEditing()
+        guard window.firstResponder is HotKeyRecorderNSView else { return }
         window.makeFirstResponder(nil)
     }
 
@@ -115,8 +151,10 @@ final class SettingsWindowController: NSObject, NSWindowDelegate {
     }
 
     private func select(tab: SettingsTab) {
+        coordinator.endLayoutEditing()
         // 点已选中的标签早退，不空放一遍高度动画。
         guard tabState.selected != tab else { return }
+        if tab == .diagnostics { diagnosticsSession?.loadIssues() }
         // **先改再量**：量高探针共享这份 tabState，改完它量到的才是新页。
         tabState.selected = tab
         window?.toolbar?.selectedItemIdentifier = NSToolbarItem.Identifier(tab.rawValue)
@@ -153,7 +191,7 @@ final class SettingsWindowController: NSObject, NSWindowDelegate {
     /// `animated` 只有切页路径传 true（顶边左边固定、底边动画到新页高度）。
     /// `present()` 与授权 sink 走默认 false——与一页式时代的行为一致。
     private func resizeToFitKeepingTopEdge(animated: Bool = false) {
-        guard let window else { return }
+        guard let window, let diagnosticsSession else { return }
         // The probe must carry the same fixed width as the real window (`SettingsWindowView` puts
         // `.frame(width:)` outside its ScrollView). `fittingSize` proposes no width, so without it
         // every wrapping note measures single-line and the window comes up short by one line per
@@ -165,6 +203,8 @@ final class SettingsWindowController: NSObject, NSWindowDelegate {
                 licenseStore: licenseStore,
                 tabState: tabState,
                 feedbackDraft: feedbackDraft,
+                diagnostics: diagnosticsSession,
+                collectDiagnostics: collectDiagnostics,
                 onShowWelcomeGuide: onShowWelcomeGuide
             )
             .frame(width: SettingsWindowView.contentWidth)

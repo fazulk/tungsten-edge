@@ -1,10 +1,76 @@
 import ApplicationServices
 import CoreGraphics
+import Foundation
 
 enum PanelVisibilityReason: Hashable {
     case fullscreen
     case fullscreenTransitionPending
     case edgeAutoHide
+}
+
+struct DiagnosticVisibilityChange: Equatable {
+    let at: Date
+    let unit: String
+    let screen: String
+    let visible: Bool
+    let reasons: [String]
+    let source: String
+}
+
+struct DiagnosticVisibilityHistory {
+    private(set) var changes: [DiagnosticVisibilityChange] = []
+    private var visibilityByUnit: [String: Bool] = [:]
+
+    @discardableResult
+    mutating func noteVisibilityChange(
+        unit: String, screen: String, previousVisible: Bool, visible: Bool,
+        reasons: Set<PanelVisibilityReason>, source: String, at: Date = Date()
+    ) -> DiagnosticVisibilityChange? {
+        let previous = visibilityByUnit[unit] ?? previousVisible
+        visibilityByUnit[unit] = visible
+        guard previous != visible else { return nil }
+        let change = DiagnosticVisibilityChange(at: at, unit: unit, screen: screen, visible: visible,
+                                               reasons: Self.reasonNames(reasons), source: source)
+        changes.append(change)
+        if changes.count > 40 { changes.removeFirst(changes.count - 40) }
+        return change
+    }
+
+    mutating func remove(unit: String) { visibilityByUnit.removeValue(forKey: unit) }
+
+    static func reasonNames(_ reasons: Set<PanelVisibilityReason>) -> [String] {
+        reasons.map { reason in
+            switch reason {
+            case .fullscreen: return "fullscreen"
+            case .fullscreenTransitionPending: return "fullscreenTransitionPending"
+            case .edgeAutoHide: return "edgeAutoHide"
+            }
+        }.sorted()
+    }
+}
+
+@MainActor
+final class DiagnosticVisibilityRecorder {
+    static let shared = DiagnosticVisibilityRecorder()
+    var history = DiagnosticVisibilityHistory()
+    private var bursts: [String: IssueFullscreenBurst] = [:]
+    private let issueLog: IssueLog
+
+    init(issueLog: IssueLog = .shared) { self.issueLog = issueLog }
+
+    func remove(unit: String) {
+        history.remove(unit: unit)
+        bursts.removeValue(forKey: unit)
+    }
+
+    func noteVisibilityChange(unit: String, screen: String, previousVisible: Bool, visible: Bool,
+                              reasons: Set<PanelVisibilityReason>, source: String, at: Date = Date()) {
+        guard history.noteVisibilityChange(unit: unit, screen: screen, previousVisible: previousVisible,
+            visible: visible, reasons: reasons, source: source, at: at) != nil else { return }
+        let event = bursts[unit, default: IssueFullscreenBurst()].change(visible: visible,
+            fullscreenReason: reasons.contains(.fullscreen) || reasons.contains(.fullscreenTransitionPending), at: at)
+        issueLog.record(event, bundleID: "com.caye.macosdockcc.v2", at: at)
+    }
 }
 
 enum FullscreenSpaceHoldDisposition: Equatable {
@@ -102,6 +168,7 @@ enum EdgeAutoHideInhibitor: Hashable {
     /// inhibitor also clears an existing auto-hide, so putting it on every unit would wake
     /// bars that other screens had hidden.
     case interactiveResize
+    case interactiveLabelWidth
 }
 
 struct PanelVisibilityState: Equatable {

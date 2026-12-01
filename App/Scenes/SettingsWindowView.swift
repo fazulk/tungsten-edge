@@ -15,6 +15,8 @@ struct SettingsWindowView: View {
     @ObservedObject var licenseStore: LicenseStore
     @ObservedObject var tabState: SettingsTabState
     let feedbackDraft: FeedbackDraftState
+    @ObservedObject var diagnostics: DiagnosticsSession
+    let collectDiagnostics: (Bool, @escaping (String) -> Void) -> Void
     /// 「通用」页那颗「重新打开新手引导」按钮的动作。**不给默认值**：这里没有任何测试
     /// 会检查 SwiftUI 调用点，给了默认值就等于让"漏传"编译通过（AGENTS.md 的 no-default 铁律）。
     let onShowWelcomeGuide: () -> Void
@@ -30,6 +32,8 @@ struct SettingsWindowView: View {
                 licenseStore: licenseStore,
                 tabState: tabState,
                 feedbackDraft: feedbackDraft,
+                diagnostics: diagnostics,
+                collectDiagnostics: collectDiagnostics,
                 onShowWelcomeGuide: onShowWelcomeGuide
             )
         }
@@ -45,6 +49,8 @@ struct SettingsWindowContent: View {
     /// Feedback drafts live on the controller, not in `@State`: they must survive closing the
     /// window, which tears this whole tree down.
     @ObservedObject var feedbackDraft: FeedbackDraftState
+    @ObservedObject var diagnostics: DiagnosticsSession
+    let collectDiagnostics: (Bool, @escaping (String) -> Void) -> Void
     let onShowWelcomeGuide: () -> Void
 
     @State private var presentedAlert: SettingsAlert?
@@ -59,6 +65,7 @@ struct SettingsWindowContent: View {
             case .advanced: advancedPane
             case .license: licensePane
             case .feedback: feedbackPane
+            case .diagnostics: diagnosticsPane
             case .about: aboutPane
             }
         }
@@ -91,37 +98,50 @@ struct SettingsWindowContent: View {
     /// fill and dividers follow each OS release; macOS 12 has no grouped form and keeps the
     /// hand-built layouts in the `else` branches.
     ///
-    /// 「通用」页: one box — label leading, control trailing — with the setup-guide entry under
-    /// it. Rows carry no grey note; the one disclosure this page owes (scroll reversal) sits
-    /// behind that row's help button.
+    /// 「通用」页: three boxes — app-wide (scroll reversal included: it acts system-wide),
+    /// Taskbar, Keyboard Shortcuts; label leading, control trailing — with the setup-guide
+    /// entry under them. Rows carry no grey note; the one
+    /// disclosure this page owes (scroll reversal) sits behind that row's help button.
     @ViewBuilder
     private var generalPane: some View {
         if #available(macOS 13.0, *) {
             VStack(alignment: .trailing, spacing: 0) {
                 systemForm {
-                    languagePicker
-                    // Plain stacks, not `LabeledContent`: that aligns on the text baseline, which
-                    // an AppKit-backed control lacks — the recorder drops below its own label.
-                    HStack {
-                        Text("Appearance")
-                        Spacer(minLength: 12)
-                        appearanceCards
+                    Section {
+                        languagePicker
+                        // Plain stacks, not `LabeledContent`: that aligns on the text baseline,
+                        // which an AppKit-backed control lacks — the recorder drops below its
+                        // own label.
+                        HStack {
+                            Text("Appearance")
+                            Spacer(minLength: 12)
+                            appearanceCards
+                        }
+                        // System-wide, not a taskbar setting — it stays out of the Taskbar box.
+                        HStack {
+                            scrollReverserLabel
+                            Spacer(minLength: 12)
+                            scrollReverserToggle
+                                .toggleStyle(.switch)
+                                .labelsHidden()
+                        }
                     }
-                    if Self.showsFrontWindowBarToggle {
+                    // Headers as `Text`: Scripts/check_localization.py scans `Text(` literals,
+                    // not `Section(`.
+                    Section {
                         frontWindowBarToggle
                             .toggleStyle(.switch)
+                    } header: {
+                        Text("Taskbar")
                     }
-                    HStack {
-                        Text("Show/hide taskbar shortcut")
-                        Spacer(minLength: 12)
-                        hotKeyControls
-                    }
-                    HStack {
-                        scrollReverserLabel
-                        Spacer(minLength: 12)
-                        scrollReverserToggle
-                            .toggleStyle(.switch)
-                            .labelsHidden()
+                    Section {
+                        HStack {
+                            Text("Show/hide taskbar")
+                            Spacer(minLength: 12)
+                            hotKeyControls
+                        }
+                    } header: {
+                        Text("Keyboard Shortcuts")
                     }
                 }
                 welcomeGuideButton
@@ -144,8 +164,18 @@ struct SettingsWindowContent: View {
                     } control: {
                         appearanceCards
                     }
-                    if Self.showsFrontWindowBarToggle {
-                        Divider().opacity(0.5)
+                    Divider().opacity(0.5)
+                    groupRow {
+                        scrollReverserLabel
+                    } control: {
+                        scrollReverserToggle
+                            .toggleStyle(.switch)
+                            .controlSize(.small)
+                            .labelsHidden()
+                    }
+                }
+                settingsSection("Taskbar") {
+                    settingsGroup {
                         groupRow {
                             Text("Mark the active window with a bar")
                         } control: {
@@ -155,20 +185,14 @@ struct SettingsWindowContent: View {
                                 .labelsHidden()
                         }
                     }
-                    Divider().opacity(0.5)
-                    groupRow {
-                        Text("Show/hide taskbar shortcut")
-                    } control: {
-                        hotKeyControls
-                    }
-                    Divider().opacity(0.5)
-                    groupRow {
-                        scrollReverserLabel
-                    } control: {
-                        scrollReverserToggle
-                            .toggleStyle(.switch)
-                            .controlSize(.small)
-                            .labelsHidden()
+                }
+                settingsSection("Keyboard Shortcuts") {
+                    settingsGroup {
+                        groupRow {
+                            Text("Show/hide taskbar")
+                        } control: {
+                            hotKeyControls
+                        }
                     }
                 }
                 HStack {
@@ -201,9 +225,6 @@ struct SettingsWindowContent: View {
     /// Bottom padding for a pane that ends with its form.
     private static let afterFormMargin = paneMargin - systemFormMargin
 
-    // 「高级」= 需要额外能力、默认就对、基本不用碰的开关。单独一页不是为了藏，
-    // 而是让常用页只留日常会调的东西；真想拒绝这个能力的人找得到（owner 2026-08-09，
-    // 2026-08-24 分页时 owner 确认保留「高级」这一页）。
     @ViewBuilder
     private var advancedPane: some View {
         if #available(macOS 13.0, *) {
@@ -215,12 +236,34 @@ struct SettingsWindowContent: View {
                         .fixedSize(horizontal: false, vertical: true)
                         .frame(maxWidth: .infinity, alignment: .leading)
                 }
+                Section {
+                    fixedWindowLabelWidthToggle
+                        .toggleStyle(.switch)
+                    windowLabelWidthControls
+                } header: {
+                    Text("Customization")
+                }
             }
             .padding(.bottom, Self.afterFormMargin)
         } else {
             settingsPane {
                 settingRow(note: fullscreenIntentNote) {
                     fullscreenIntentToggle
+                }
+                settingsSection("Customization") {
+                    settingsGroup {
+                        groupRow {
+                            Text("Fixed window label width")
+                        } control: {
+                            fixedWindowLabelWidthToggle
+                                .toggleStyle(.switch)
+                                .controlSize(.small)
+                                .labelsHidden()
+                        }
+                        Divider().opacity(0.5)
+                        windowLabelWidthControls
+                            .padding(.vertical, 11)
+                    }
                 }
             }
             .padding(Self.paneMargin)
@@ -235,6 +278,31 @@ struct SettingsWindowContent: View {
                 set: store.setFullscreenIntentEnabled
             )
         )
+    }
+
+    private var fixedWindowLabelWidthToggle: some View {
+        Toggle("Fixed window label width", isOn: binding(
+            get: { store.fixedWindowLabelWidth },
+            set: coordinator.setFixedWindowLabelWidth))
+    }
+
+    private var windowLabelWidthControls: some View {
+        VStack(alignment: .leading, spacing: 6) {
+            HStack {
+                Text("Window label width")
+                Spacer(minLength: 8)
+                Button("Reset") { coordinator.setWindowLabelWidth(.default) }
+                    .controlSize(.small)
+                    .disabled(store.windowLabelWidth == .default)
+            }
+            HStack(spacing: 8) {
+                Text("Narrow").font(.caption).fixedSize()
+                WindowLabelWidthSlider(width: store.windowLabelWidth, coordinator: coordinator)
+                    .frame(minWidth: 80, maxWidth: .infinity)
+                    .frame(height: 26)
+                Text("Wide").font(.caption).fixedSize()
+            }
+        }
     }
 
     private var fullscreenIntentNote: String {
@@ -279,6 +347,7 @@ struct SettingsWindowContent: View {
                     feedbackEditor
                         .scrollContentBackground(.hidden)
                     feedbackAttachmentRow(isEnabled: presentation.isEnabled)
+                    feedbackDiagnosticsControls(isEnabled: presentation.isEnabled)
                     feedbackContactRow(presentation)
                 } header: {
                     feedbackLeadIn
@@ -305,6 +374,7 @@ struct SettingsWindowContent: View {
                                 .stroke(Color(nsColor: .separatorColor), lineWidth: 1)
                         )
                     feedbackAttachmentRow(isEnabled: presentation.isEnabled)
+                    feedbackDiagnosticsControls(isEnabled: presentation.isEnabled)
                     feedbackContactRow(presentation)
                     feedbackDisclosure
                 }
@@ -319,61 +389,146 @@ struct SettingsWindowContent: View {
             systemForm {
                 aboutVersionRow
                 autoUpdateToggle
-                diagnosticsRow
+                autoDownloadToggle
             }
             .padding(.bottom, Self.afterFormMargin)
         } else {
             settingsPane {
                 aboutVersionRow
                 autoUpdateToggle
-                diagnosticsRow
+                autoDownloadToggle
             }
             .padding(Self.paneMargin)
         }
     }
 
-    /// Copies `DiagnosticReport` to the clipboard so a user can paste it into a chat or the
-    /// feedback box. Nothing is sent: the feedback form's disclosed fields stay as they are.
-    private var diagnosticsRow: some View {
-        HStack(spacing: 12) {
-            Text("Diagnostic Info")
-            Spacer()
-            Button("Copy") {
-                let report = DiagnosticReport.collect(appVersion: coordinator.versionTitle)
-                NSPasteboard.general.clearContents()
-                NSPasteboard.general.setString(report.text, forType: .string)
-                Self.presentCopiedDiagnostics(report.text)
-            }
+    @ViewBuilder
+    private var diagnosticsPane: some View {
+        if #available(macOS 13.0, *) {
+            systemForm { diagnosticsControls }
+                .padding(.bottom, Self.afterFormMargin)
+        } else {
+            settingsPane { diagnosticsControls }
+                .padding(Self.paneMargin)
         }
     }
 
-    /// Shows what was just copied, so the user sees exactly what they are about to paste.
-    /// An `NSAlert` sheet rather than `SettingsAlert`: a SwiftUI alert cannot hold a scrolling
-    /// text box, and the report as a plain message makes the alert a screen tall.
-    private static func presentCopiedDiagnostics(_ text: String) {
-        // The scrollable-text-view factory sizes the document to its content and starts at the
-        // top; a hand-built NSTextView in a scroll view opens scrolled one line down.
-        let scrollView = NSTextView.scrollableTextView()
-        scrollView.frame = NSRect(x: 0, y: 0, width: 420, height: 236)
-        scrollView.borderType = .bezelBorder
-        if let textView = scrollView.documentView as? NSTextView {
-            textView.isEditable = false
-            textView.isSelectable = true
-            textView.font = .monospacedSystemFont(ofSize: 11, weight: .regular)
-            textView.textContainerInset = NSSize(width: 6, height: 6)
-            textView.string = text
+    @ViewBuilder
+    private var diagnosticsControls: some View {
+        VStack(alignment: .leading, spacing: 4) {
+            Text("Diagnostic Report")
+            Text("The windows, permissions and settings Tungsten Edge currently sees. Your home directory is shown as ~.")
+                .font(.caption).foregroundStyle(.secondary)
+                .fixedSize(horizontal: false, vertical: true)
         }
+        diagnosticsTitlesToggle
+        VStack(alignment: .leading, spacing: 8) {
+            diagnosticsReportBox
+            diagnosticsActionRow
+        }
+        .onAppear {
+            if diagnostics.report == nil { refreshDiagnostics() }
+        }
+        recentIssuesSection
+    }
 
-        let alert = NSAlert()
-        alert.messageText = String(localized: "Diagnostic Info Copied")
-        alert.informativeText = String(localized: "Paste it into a feedback message or send it to us. It contains only the app, system and display details shown below — no personal information.")
-        alert.accessoryView = scrollView
-        alert.addButton(withTitle: String(localized: "OK"))
-        if let window = NSApp.keyWindow {
-            alert.beginSheetModal(for: window)
-        } else {
-            alert.runModal()
+    private var recentIssuesSection: some View {
+        VStack(alignment: .leading, spacing: 8) {
+            if diagnostics.issueRows.isEmpty {
+                Text("Event Log")
+                Text("Tungsten Edge hasn't noticed anything unusual in the last two weeks.")
+                    .foregroundStyle(.secondary)
+                    .fixedSize(horizontal: false, vertical: true)
+                Text("Only problems Tungsten Edge can notice by itself are listed here.")
+                    .foregroundStyle(.secondary)
+                    .fixedSize(horizontal: false, vertical: true)
+            } else {
+                DisclosureGroup(isExpanded: $diagnostics.issuesExpanded) {
+                    VStack(alignment: .leading, spacing: 8) {
+                        ForEach(Array(diagnostics.issueRows.prefix(20).enumerated()), id: \.offset) { _, entry in
+                            issueRow(entry)
+                        }
+                        if diagnostics.issueRows.count > 20 {
+                            Text(String(format: String(localized: "%d more — Copy Report includes all of them."), diagnostics.issueRows.count - 20))
+                                .font(.caption).foregroundStyle(.secondary)
+                        }
+                    }
+                    .padding(.top, 4)
+                } label: {
+                    HStack {
+                        Text("Event Log")
+                        Spacer()
+                        Text(String(format: String(localized: "%d in the last two weeks"), diagnostics.issueRows.count))
+                            .foregroundStyle(.secondary)
+                    }
+                }
+            }
+            Text("Problems Tungsten Edge doesn't notice itself, such as an extra cell, won't appear here. If you see one, click Copy Report while it's still on screen.")
+                .font(.caption).foregroundStyle(.secondary)
+                .fixedSize(horizontal: false, vertical: true)
         }
+    }
+
+    private func issueRow(_ entry: IssueLogEntry) -> some View {
+        HStack(alignment: .firstTextBaseline, spacing: 8) {
+            Text(issueRowText(entry))
+                .font(.callout)
+                .fixedSize(horizontal: false, vertical: true)
+            Spacer(minLength: 8)
+            Text(entry.kind.statusLabel)
+                .font(.caption).foregroundStyle(.secondary)
+        }
+    }
+
+    private func issueRowText(_ entry: IssueLogEntry) -> String {
+        let formatter = DateFormatter()
+        formatter.dateFormat = "MM-dd HH:mm"
+        return [formatter.string(from: entry.ts), AppDisplayNameResolver.displayName(for: entry.bundleID),
+                entry.kind.sentence, String(format: String(localized: "%d times"), entry.count)].joined(separator: " · ")
+    }
+
+    /// The report box keeps one height whether empty, collecting or full: content that grows
+    /// after the window opens does not resize it, so a box sized to its text would be clipped.
+    private static let diagnosticsReportHeight: CGFloat = 200
+
+    private var diagnosticsActionRow: some View {
+        HStack(spacing: 12) {
+            Text(diagnosticsStatusText)
+                .font(.caption).foregroundStyle(.secondary)
+            Button("Collect Again", action: refreshDiagnostics)
+                .disabled(diagnostics.isCollecting)
+            Spacer()
+            Button(action: copyDiagnostics) {
+                if diagnostics.showsCopied {
+                    Label("Copied", systemImage: "checkmark")
+                } else {
+                    Text("Copy Report")
+                }
+            }
+            .disabled(diagnostics.report == nil)
+        }
+    }
+
+    private var diagnosticsStatusText: String {
+        if diagnostics.collectionFailed {
+            return String(localized: "Couldn’t collect diagnostics. Try collecting again.")
+        }
+        guard !diagnostics.isCollecting, let collectedAt = diagnostics.collectedAt else {
+            return String(localized: "Collecting…")
+        }
+        let time = DateFormatter.localizedString(from: collectedAt, dateStyle: .none, timeStyle: .short)
+        return String(format: String(localized: "Collected at %@"), time)
+    }
+
+    private func refreshDiagnostics() {
+        diagnostics.collect(using: collectDiagnostics)
+    }
+
+    private func copyDiagnostics() {
+        guard let report = diagnostics.report else { return }
+        NSPasteboard.general.clearContents()
+        NSPasteboard.general.setString(report, forType: .string)
+        diagnostics.markCopied()
     }
 
     // 登录时启动 2026-08-24 当天两度搬家：随去重进过设置窗口，owner 复议后定为
@@ -479,10 +634,6 @@ struct SettingsWindowContent: View {
             isOn: binding(get: { store.scrollReverserEnabled }, set: store.setScrollReverserEnabled)
         )
     }
-
-    /// The front-window bar is held back from release: the row stays built (its strings stay referenced
-    /// for check_localization) but is not shown, so `frontWindowBar` keeps its default off.
-    private static let showsFrontWindowBarToggle = false
 
     private var frontWindowBarToggle: some View {
         Toggle(
@@ -619,12 +770,6 @@ struct SettingsWindowContent: View {
                 }
             }
             Spacer()
-            // Sparkle 自带结果界面（有新版 / 已是最新 / 查不到），所以这里不再接
-            // `SettingsAlert`——原来那条「去官网手动下载」的提示随之删掉了。
-            Button("Check for Updates…") {
-                coordinator.checkForUpdates()
-            }
-            .disabled(!coordinator.canCheckForUpdates)
         }
     }
 
@@ -641,16 +786,29 @@ struct SettingsWindowContent: View {
         )
     }
 
-    /// 应用内反馈表单（2026-08-24，同日拎成独立标签页）：类型三选一 + 随类型变的引导
-    /// 文字 + 正文 + 选填联系方式 → 官网 `/api/feedback` → D1，owner 在本机控制台看。
-    /// 为什么不是 GitHub / mailto：国内用户打不开 GitHub，mailto 依赖装好的邮件客户端。
+    /// Off → back to asking before each download. Sparkle downloads only on automatic checks, so the
+    /// box is greyed out while those are off. 「并安装」 is in the label because a downloaded update
+    /// always installs when the app quits.
+    private var autoDownloadToggle: some View {
+        Toggle(
+            "Download and install updates automatically",
+            isOn: Binding(
+                get: { coordinator.automaticallyDownloadsUpdates },
+                set: { coordinator.automaticallyDownloadsUpdates = $0 }
+            )
+        )
+        .disabled(!coordinator.automaticallyChecksForUpdates)
+    }
+
+    /// Feedback pane: category + message + attachments + optional diagnostics + contact → `/api/feedback`.
     ///
-    /// ⚠️ **所有高度固定**（TextEditor 定高 140pt；placeholder 是 overlay，不占布局；
-    /// 附件区定高 44pt 且**始终渲染**，加到 3 个也不换行；发送后清空不改布局），
-    /// 结果一律走 `SettingsAlert`——窗口只在 `present()`、license sink 和切页时量高度，
-    /// 就地长出状态行或让附件把 pane 顶高，都只会变成可滚动。
-    /// ⚠️ 披露行必须与实际发送的内容一致（六项：正文 / 联系方式 / 版本 / macOS / 语言 / 附件）；
-    /// 类型并入 message（`FeedbackComposition` 是组装唯一入口），不是独立字段。
+    /// ⚠️ Every height is fixed (editor 140pt, placeholder is an overlay, the attachment row is always
+    /// rendered at 44pt, results go through `SettingsAlert`): the window only re-measures on `present()`,
+    /// tab switches, the license sink and the `includesDiagnostics` sink, so anything that grows in place
+    /// just turns the pane scrollable. The diagnostics block is the one part that changes height, and it
+    /// does so only through that checkbox.
+    /// ⚠️ The disclosure line must list exactly what is sent; the category rides inside `message`
+    /// (`FeedbackComposition` is the only assembler), not as a separate field.
     private var feedbackLeadIn: some View {
         Text("Ran into a problem or have an idea? Write to us here.")
             .font(.callout)
@@ -695,12 +853,71 @@ struct SettingsWindowContent: View {
                 .disabled(
                     !presentation.isEnabled
                         || feedbackDraft.message.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty
+                        || !diagnostics.canSendFeedback(includingDiagnostics: feedbackDraft.includesDiagnostics)
                 )
         }
     }
 
+    private var feedbackDiagnosticsStatus: String {
+        guard !diagnostics.canSendFeedback(includingDiagnostics: feedbackDraft.includesDiagnostics) else { return "" }
+        return diagnostics.collectionFailed
+            ? String(localized: "Couldn’t collect diagnostics. Try collecting again.")
+            : String(localized: "Collecting diagnostics…")
+    }
+
+    @ViewBuilder
+    private func feedbackDiagnosticsControls(isEnabled: Bool) -> some View {
+        VStack(alignment: .leading, spacing: 8) {
+            Toggle("Attach Diagnostics", isOn: Binding(
+                get: { feedbackDraft.includesDiagnostics },
+                set: {
+                    feedbackDraft.includesDiagnostics = $0
+                    diagnostics.discardReport()
+                    if $0 { refreshDiagnostics() }
+                }
+            ))
+            .toggleStyle(.checkbox)
+            if feedbackDraft.includesDiagnostics {
+                diagnosticsTitlesToggle
+                diagnosticsReportBox
+                HStack(alignment: .firstTextBaseline) {
+                    Text(feedbackDiagnosticsStatus)
+                        .font(.caption)
+                        .foregroundStyle(.secondary)
+                        .fixedSize(horizontal: false, vertical: true)
+                    Spacer(minLength: 0)
+                    Button("Collect Again", action: refreshDiagnostics)
+                        .disabled(diagnostics.isCollecting)
+                }
+            }
+        }
+        .disabled(!isEnabled)
+        .onAppear {
+            if feedbackDraft.includesDiagnostics, diagnostics.report == nil, !diagnostics.collectionFailed {
+                refreshDiagnostics()
+            }
+        }
+    }
+
+    private var diagnosticsTitlesToggle: some View {
+        Toggle("Include Window Titles", isOn: Binding(
+            get: { diagnostics.includesTitles },
+            set: { diagnostics.setIncludesTitles($0); refreshDiagnostics() }
+        ))
+    }
+
+    private var diagnosticsReportBox: some View {
+        DiagnosticsReportTextView(text: diagnostics.report ?? "")
+            .frame(height: Self.diagnosticsReportHeight)
+            .overlay {
+                if diagnostics.isCollecting {
+                    ProgressView().controlSize(.small)
+                }
+            }
+    }
+
     private var feedbackDisclosure: some View {
-        Text("Only your message, the contact you enter, the app version, your macOS version, the interface language and the attachments you add (kept for at most 90 days) are sent.")
+        Text("Only your message, the contact you enter, the app version, your macOS version, the interface language, the attachments you add (kept for at most 90 days) and diagnostics you choose to attach (app list and window state) are sent.")
             .font(.caption)
             .foregroundStyle(.secondary)
             .fixedSize(horizontal: false, vertical: true)
@@ -783,6 +1000,7 @@ struct SettingsWindowContent: View {
     ]
 
     private func submitFeedback() {
+        guard diagnostics.canSendFeedback(includingDiagnostics: feedbackDraft.includesDiagnostics) else { return }
         // 先组装再上锁：空正文直接返回，不占 submitting 状态（按钮 disabled 已挡，这里兜底）。
         guard let composed = FeedbackComposition.compose(
             category: feedbackDraft.category, message: feedbackDraft.message
@@ -790,9 +1008,11 @@ struct SettingsWindowContent: View {
         guard coordinator.beginFeedback() else { return }
         let contact = feedbackDraft.contact
         let attachments = feedbackDraft.attachments
+        // Capture exactly the displayed generation before the asynchronous submission starts.
+        let report = feedbackDraft.includesDiagnostics ? diagnostics.report : nil
         Task {
             let content = await coordinator.performFeedback(
-                message: composed, contact: contact, attachments: attachments
+                message: composed, contact: contact, diagnostics: report, attachments: attachments
             )
             coordinator.finishFeedback()
             // 失败时草稿**全保留**（含附件列表）：40MB 重选一遍是很实在的惩罚。
@@ -904,6 +1124,19 @@ struct SettingsWindowContent: View {
             content()
         }
         .frame(maxWidth: .infinity, alignment: .leading)
+    }
+
+    /// macOS 12 stand-in for a grouped form's titled `Section`: the title sits above its box.
+    private func settingsSection<Content: View>(
+        _ title: LocalizedStringKey,
+        @ViewBuilder content: () -> Content
+    ) -> some View {
+        VStack(alignment: .leading, spacing: 6) {
+            Text(title)
+                .font(.headline)
+                .padding(.leading, 4)
+            content()
+        }
     }
 
     /// macOS 12 stand-in for the grouped form's box: rows stacked edge to edge, a `Divider()`
@@ -1214,5 +1447,31 @@ extension DiagnosticReport {
         var buffer = [CChar](repeating: 0, count: size)
         guard sysctlbyname("hw.model", &buffer, &size, nil, 0) == 0 else { return nil }
         return String(cString: buffer)
+    }
+}
+
+/// Read-only, selectable report text. AppKit rather than a SwiftUI `Text`: a busy machine's
+/// report runs to hundreds of lines, which a SwiftUI text view scrolls and selects poorly.
+private struct DiagnosticsReportTextView: NSViewRepresentable {
+    let text: String
+
+    func makeNSView(context: Context) -> NSScrollView {
+        // The factory sizes the document to its content and starts at the top; a hand-built
+        // NSTextView in a scroll view opens scrolled one line down.
+        let scrollView = NSTextView.scrollableTextView()
+        scrollView.borderType = .bezelBorder
+        if let textView = scrollView.documentView as? NSTextView {
+            textView.isEditable = false
+            textView.isSelectable = true
+            textView.font = .monospacedSystemFont(ofSize: 11, weight: .regular)
+            textView.textContainerInset = NSSize(width: 6, height: 6)
+        }
+        return scrollView
+    }
+
+    func updateNSView(_ scrollView: NSScrollView, context: Context) {
+        guard let textView = scrollView.documentView as? NSTextView, textView.string != text else { return }
+        textView.string = text
+        textView.scrollToBeginningOfDocument(nil)
     }
 }
